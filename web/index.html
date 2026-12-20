@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Comparative analysis of skin lesion recognition under color and illumination shifts.">
+
+    <title>Skin Lesion Recognition</title>
+</head>
+
+<body>
+
+    <!-- Application header -->
+    <header class="header">
+        <div class="container header-content">
+
+            <div class="header-title">
+                <span class="eyebrow">Pattern Recognition</span>
+
+                <h1>Skin Lesion Recognition</h1>
+
+                <p> Under color and Illumination shifts</p>
+            </div>
+
+            <!-- <div class="api-status" id="api-status" role="status">
+                <span class="status-dot"></span>
+                <span id="api-status-text">Connecting...</span>
+            </div> -->
+
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- Research overview -->
+        <section class="research-overview">
+            <h2>Research Overview</h2>
+
+            <p>
+                This application compares two ResNet-18 models trained
+                on the HAM10000 dataset to investigate the impact of
+                color augmentation on skin lesion classification
+                under controlled color and illumination shifts.
+            </p>
+
+            <!-- <div class="research-tags">
+                <span>HAM10000</span>
+                <span>ResNet-18</span>
+                <span>7 Classes</span>
+                <span>Transfer Learning</span>
+            </div> -->
+        </section>
+
+        <!-- Main application workspace -->
+        <div class="workspace">
+
+            <!-- Left column: user controls -->
+            <aside class="control-panel">
+
+                <!-- Image upload -->
+                <section class="card">
+                    <div class="section-heading">
+                        <span class="section-number">01</span>
+                        <h2>Image Upload</h2>
+                    </div>
+
+                    <p class="section-description">
+                        Select a sample skin lesion image
+                    </p>
+
+                    <div class="upload-area" id="upload-area">
+
+                        <input
+                            type="file"
+                            id="image-input"
+                            accept="image/jpeg,image/png,image/webp"
+                            hidden
+                        >
+
+                        <div id="upload-placeholder">
+                          
+
+                            <button
+                                type="button"
+                                class="button button-secondary"
+                                id="browse-button"
+                            >
+                                Browse Files
+                            </button>
+                        </div>
+
+                        <img
+                            id="upload-preview"
+                            class="upload-preview"
+                            alt="Selected image preview"
+                            hidden
+                        >
+
+                    </div>
+
+                    <p class="file-info" id="file-info">
+                        JPG, PNG or WEBP · Maximum 5 MB
+                    </p>
+                </section>
+
+                <!-- Transformation controls -->
+                <section class="card">
+
+                    <div class="section-heading">
+                        <span class="section-number">02</span>
+                        <h2>Transformation</h2>
+                    </div>
+
+                    <p class="section-description">
+                        Apply a controlled color or illumination shift.
+                    </p>
+
+                    <div class="form-group">
+                        <label for="shift-type">Transformation Type</label>
+
+                        <select id="shift-type">
+                            <option value="original">Original</option>
+                            <option value="brightness">Brightness</option>
+                            <option value="contrast">Contrast</option>
+                            <option value="saturation">Saturation</option>
+                            <option value="hue">Hue</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group" id="factor-control" hidden>
+
+                        <div class="range-header">
+                            <label for="shift-factor">Intensity</label>
+                            <output id="factor-value">1.00</output>
+                        </div>
+
+                        <input
+                            type="range"
+                            id="shift-factor"
+                            min="0.6"
+                            max="1.4"
+                            step="0.01"
+                            value="1"
+                        >
+
+                        <div class="range-labels">
+                            <span id="factor-min">0.60</span>
+                            <span id="factor-max">1.40</span>
+                        </div>
+
+                    </div>
+
+                    <!-- <p class="helper-text">
+                        Only one transformation is applied at a time.
+                    </p> -->
+
+                    <div class="action-buttons">
+
+                        <button
+                            type="button"
+                            class="button button-primary"
+                            id="compare-button"
+                            disabled
+                        >
+                            Compare Models
+                        </button>
+
+                        <button
+                            type="button"
+                            class="button button-secondary"
+                            id="reset-button"
+                        >
+                            Reset
+                        </button>
+
+                    </div>
+
+                    <div
+                        class="feedback-message"
+                        id="feedback-message"
+                        role="status"
+                        hidden
+                    ></div>
+
+                </section>
+
+            </aside>
+
+
+            <!-- <div class="results-panel"> -->
+              <div class="results-panel" id="results-panel" hidden>
+                <!-- Image comparison -->
+                <section class="card">
+
+                    <div class="section-heading">
+                        <span class="section-number">03</span>
+                        <h2>Image Comparison</h2>
+                    </div>
+
+                    <p class="section-description">
+                        Visual comparison of the model input before
+                        and after the selected transformation.
+                    </p>
+
+                    <div class="image-grid">
+
+                        <figure class="image-card">
+
+                            <figcaption>Original Image</figcaption>
+
+                            <div class="image-frame">
+
+                                <span id="original-placeholder">
+                                    No image available
+                                </span>
+
+                                <img
+                                    id="original-image"
+                                    alt="Original model input"
+                                    hidden
+                                >
+
+                            </div>
+
+                            <span class="image-caption">
+                                224 × 224 · RGB
+                            </span>
+
+                        </figure>
+
+                        <figure class="image-card">
+
+                            <figcaption>Transformed Image</figcaption>
+
+                            <div class="image-frame">
+
+                                <span id="transformed-placeholder">
+                                    No image available
+                                </span>
+
+                                <img
+                                    id="transformed-image"
+                                    alt="Transformed model input"
+                                    hidden
+                                >
+
+                            </div>
+
+                            <span
+                                class="image-caption"
+                                id="transformation-caption"
+                            >
+                                No transformation applied
+                            </span>
+
+                        </figure>
+
+                    </div>
+
+                </section>
+
+                <!-- Model comparison -->
+                <section class="card">
+
+                    <div class="section-heading">
+                        <span class="section-number">04</span>
+                        <h2>Model Comparison</h2>
+                    </div>
+
+                    <p class="section-description">
+                        Compare classification results from both
+                        models under the same input conditions.
+                    </p>
+
+                    <div class="model-grid">
+
+                        <!-- Model A -->
+                        <article class="model-card model-a">
+
+                            <div class="model-header">
+                                <span class="model-badge">Model A</span>
+                                <h3>Baseline</h3>
+                                <p>Without color augmentation</p>
+                            </div>
+
+                            <div
+                                class="model-results"
+                                id="model-a-results"
+                            >
+                                <p class="empty-state">
+                                    Waiting for prediction...
+                                </p>
+                            </div>
+
+                        </article>
+
+                        <!-- Model B -->
+                        <article class="model-card model-b">
+
+                            <div class="model-header">
+                                <span class="model-badge">Model B</span>
+                                <h3>Augmented</h3>
+                                <p>With color augmentation</p>
+                            </div>
+
+                            <div
+                                class="model-results"
+                                id="model-b-results"
+                            >
+                                <p class="empty-state">
+                                    Waiting for prediction...
+                                </p>
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                </section>
+
+            </div>
+
+        </div>
+
+        <!-- Research disclaimer -->
+        <!-- <section class="disclaimer">
+            <h3>Research Use Only</h3>
+
+            <p>
+                This application is intended exclusively for research
+                and educational purposes. It is not a medical device
+                and must not be used for clinical diagnosis.
+                Please use anonymized research images only.
+            </p>
+        </section> -->
+
+    </main>
+
+   
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <p class="team-name">Developed by</p>
+
+            <h3>Fabio Henriquez &amp; Dursun Can Uzel</h3>
+            <p>M.Sc. Software Engineering Students</p>
+            <p>University of Europe for Applied Sciences</p>
+
+            <div class="footer-links">
+
+                <a
+                    href="https://github.com/DDursuncanuzel/skin-lesion-recognition"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    GitHub Repository
+                </a>
+
+                <a
+                    href="https://doi.org/10.7910/DVN/DBW86T"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    HAM10000 Dataset
+                </a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+
+</body>
+</html>
