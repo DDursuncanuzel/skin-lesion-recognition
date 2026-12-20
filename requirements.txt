@@ -1,6 +1,24 @@
-fastapi==0.168.3
-uvicorn==0.58.0
-python-multipart==0.0.37
-Pillow==13.0.0
+# Deep Learning
 torch==2.11.0
 torchvision==0.26.0
+
+# Data Analysis
+numpy==2.1.3
+pandas==2.3.3
+
+# Machine Learning and Evaluation
+scikit-learn==1.6.1
+
+# Image Processing
+Pillow==13.0.0
+
+# Data Visualization
+matplotlib==3.10.0
+seaborn==0.13.2
+
+# Utilities
+tqdm==4.67.3
+
+# Notebook Environment
+jupyter
+ipykernel
