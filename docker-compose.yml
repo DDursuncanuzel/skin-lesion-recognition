@@ -1,0 +1,30 @@
+services:
+  skin-lesion-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    container_name: skin-lesion-api
+
+    restart: unless-stopped
+
+    ports:
+      - "127.0.0.1:8001:8000"
+
+    environment:
+      ALLOWED_ORIGINS: "${ALLOWED_ORIGINS:-http://localhost:5173}"
+
+    cpus: 1.0
+
+    mem_limit: 1500m
+
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/health', timeout=5)"
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
