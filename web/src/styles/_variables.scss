@@ -1,0 +1,35 @@
+// Typography
+$font-family: 'Inter', -apple-system, BlinkMacSystemFont,
+    'Segoe UI', sans-serif;
+
+// Main colors
+$primary: #1e3a5f;
+$primary-hover: #162d49;
+$background: #f1f5f9;
+$surface: #ffffff;
+
+
+$text-primary: #1e293b;
+$text-secondary: #64748b;
+
+
+$model-a: #2563eb;
+$model-a-light: #eff6ff;
+
+$model-b: #0d9488;
+$model-b-light: #f0fdfa;
+
+
+$success: #16a34a;
+$error: #dc2626;
+$warning: #d97706;
+
+
+$border-color: #e2e8f0;
+$border-radius: 12px;
+$shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
+
+// Layout
+$container-width: 1280px;
+$breakpoint-tablet: 1024px;
+$breakpoint-mobile: 640px;

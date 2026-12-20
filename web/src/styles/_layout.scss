@@ -1,0 +1,220 @@
+@use 'variables' as v;
+
+// Global reset
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+
+
+body {
+    font-family: v.$font-family;
+    background-color: v.$background;
+    color: v.$text-primary;
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+button,
+input,
+select {
+    font: inherit;
+}
+
+button,
+select,
+input[type='range'] {
+    cursor: pointer;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+// Main container
+.container {
+    width: 100%;
+    max-width: v.$container-width;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+// Application header
+.header {
+    background-color: v.$primary;
+    color: white;
+    padding: 32px 0;
+
+    .header-content {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 24px;
+    }
+
+    .eyebrow {
+        font-size: 0.75rem;
+        text-transform: uppercase;
+        letter-spacing: 1.5px;
+        color: #cbd5e1;
+    }
+
+    h1 {
+        font-size: 2rem;
+        font-weight: 700;
+        margin: 4px 0;
+    }
+
+    p {
+        color: #cbd5e1;
+        font-size: 0.95rem;
+    }
+}
+
+// Research overview
+.research-overview {
+    padding: 28px 0;
+text-align: center;
+    h2 {
+        font-size: 1.15rem;
+        margin-bottom: 8px;
+    }
+
+    p {
+        color: v.$text-secondary;
+        max-width: 950px;
+        font-size: 0.95rem;
+        margin: 0 auto;
+    }
+}
+
+// Main 
+.workspace {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+}
+
+// Input and transformation controls
+.control-panel {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 24px;
+    width: 100%;
+    max-width: 1000px;
+    min-width: 0;
+}
+
+// Image and model comparison results
+.results-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    width: 100%;
+    max-width: 1000px;
+    min-width: 0;
+}
+// Comparison grids
+.image-grid,
+.model-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+// Academic footer
+.footer {
+    background-color: v.$primary;
+    color: #cbd5e1;
+    text-align: center;
+    padding: 32px 0;
+    margin-top: 32px;
+
+    h3 {
+        color: white;
+        font-size: 1.1rem;
+        margin: 8px 0;
+    }
+
+    p {
+        font-size: 0.85rem;
+    }
+
+    .team-name {
+        text-transform: uppercase;
+        letter-spacing: 1.5px;
+        font-size: 0.75rem;
+    }
+
+    .footer-course {
+        margin-top: 12px;
+    }
+
+    .footer-links {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 20px;
+        margin-top: 16px;
+
+        a {
+            color: #bfdbfe;
+            font-size: 0.85rem;
+            text-decoration: none;
+
+            &:hover {
+                text-decoration: underline;
+            }
+        }
+    }
+}
+
+// Tablet layout
+// Tablet layout
+@media (max-width: 800px) {
+    .header .header-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .workspace {
+        gap: 16px;
+    }
+}
+
+// Mobile layout
+@media (max-width: v.$breakpoint-mobile) {
+    .control-panel {
+    grid-template-columns: 1fr;
+}
+    .container {
+        padding: 0 16px;
+    }
+
+    .header {
+        padding: 24px 0;
+
+        h1 {
+            font-size: 1.5rem;
+        }
+    }
+
+    .image-grid,
+    .model-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .control-panel,
+    .results-panel {
+        gap: 16px;
+    }
+}
