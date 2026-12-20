@@ -231,12 +231,35 @@ __marimo__/
 # Dataset
 data/*
 !data/.gitkeep
-
-# Trained models
-models/*
-!models/.gitkeep
+!data/config.json
+!data/training_config.json
+!data/class_weights.csv
+!data/splits/
+!data/splits/*.csv
 
 # Model checkpoints
 *.pth
 *.pt
 *.ckpt
+
+# Trained models
+models/*
+!models/.gitkeep
+!models/model_a_baseline.pth
+!models/model_b_augmented.pth
+!models/inference_config.json
+
+# Frontend dependencies and build files
+node_modules/
+dist/
+.vercel/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Kaggle temporary files
+.virtual_documents/
+__results___files/
+robustness_intermediate/

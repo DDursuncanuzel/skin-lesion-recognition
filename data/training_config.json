@@ -1,0 +1,26 @@
+{
+    "seed": 42,
+    "architecture": "ResNet-18",
+    "pretrained_weights": "IMAGENET1K_V1",
+    "fine_tuning": "full_network",
+    "batch_size": 32,
+    "learning_rate": 0.0001,
+    "weight_decay": 0.0001,
+    "max_epochs": 20,
+    "early_stopping_patience": 5,
+    "early_stopping_min_delta": 0.0,
+    "optimizer": "AdamW",
+    "loss_function": "Weighted CrossEntropyLoss",
+    "primary_metric": "macro_recall",
+    "num_classes": 7,
+    "models": {
+        "model_a": {
+            "name": "Baseline",
+            "color_augmentation": false
+        },
+        "model_b": {
+            "name": "Augmented",
+            "color_augmentation": true
+        }
+    }
+}

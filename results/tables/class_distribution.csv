@@ -1,0 +1,8 @@
+class,images,description,percentage
+nv,6705,Melanocytic nevi,66.95
+mel,1113,Melanoma,11.11
+bkl,1099,Benign keratosis-like lesions,10.97
+bcc,514,Basal cell carcinoma,5.13
+akiec,327,Actinic keratoses,3.27
+vasc,142,Vascular lesions,1.42
+df,115,Dermatofibroma,1.15

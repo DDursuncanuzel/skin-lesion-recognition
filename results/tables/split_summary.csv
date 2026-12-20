@@ -1,0 +1,4 @@
+split,images,unique_lesions,percentage
+Train,6985,5228,69.75
+Validation,1481,1121,14.79
+Test,1549,1121,15.47
