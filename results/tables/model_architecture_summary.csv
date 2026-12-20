@@ -1,0 +1,3 @@
+Model,Architecture,Transfer Learning,Fine-Tuning,Color Augmentation,Total Parameters,Trainable Parameters
+Model A,ResNet-18,True,Full Network,False,11180103,11180103
+Model B,ResNet-18,True,Full Network,True,11180103,11180103

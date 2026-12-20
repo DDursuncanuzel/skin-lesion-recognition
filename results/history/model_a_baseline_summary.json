@@ -1,0 +1,9 @@
+{
+    "model_name": "model_a_baseline",
+    "epochs_completed": 8,
+    "best_epoch": 3,
+    "best_val_macro_recall": 0.7152410851434546,
+    "total_training_seconds": 839.3970646858215,
+    "total_training_minutes": 13.989951078097025,
+    "checkpoint_path": "/kaggle/working/models/model_a_baseline_best.pth"
+}

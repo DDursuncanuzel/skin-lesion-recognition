@@ -1,0 +1,351 @@
+model,condition,class_code,class_name,recall,support,original_recall,transformation,severity,direction,magnitude,factor,recall_degradation_pp,recall_retention_pct
+Model A - Baseline,original,akiec,Actinic keratoses,0.7164179104477612,67,0.7164179104477612,none,none,none,0.0,,0.0,100.0
+Model A - Baseline,original,bcc,Basal cell carcinoma,0.6326530612244898,98,0.6326530612244898,none,none,none,0.0,,0.0,100.0
+Model A - Baseline,original,bkl,Benign keratosis-like lesions,0.6625766871165644,163,0.6625766871165644,none,none,none,0.0,,0.0,100.0
+Model A - Baseline,original,df,Dermatofibroma,0.7692307692307693,13,0.7692307692307693,none,none,none,0.0,,0.0,100.0
+Model A - Baseline,original,mel,Melanoma,0.5543478260869565,184,0.5543478260869565,none,none,none,0.0,,0.0,100.0
+Model A - Baseline,original,nv,Melanocytic nevi,0.8431568431568431,1001,0.8431568431568431,none,none,none,0.0,,0.0,100.0
+Model A - Baseline,original,vasc,Vascular lesions,0.8695652173913043,23,0.8695652173913043,none,none,none,0.0,,0.0,100.0
+Model B - Augmented,original,akiec,Actinic keratoses,0.7611940298507462,67,0.7611940298507462,none,none,none,0.0,,0.0,100.0
+Model B - Augmented,original,bcc,Basal cell carcinoma,0.6326530612244898,98,0.6326530612244898,none,none,none,0.0,,0.0,100.0
+Model B - Augmented,original,bkl,Benign keratosis-like lesions,0.6748466257668712,163,0.6748466257668712,none,none,none,0.0,,0.0,100.0
+Model B - Augmented,original,df,Dermatofibroma,0.8461538461538461,13,0.8461538461538461,none,none,none,0.0,,0.0,100.0
+Model B - Augmented,original,mel,Melanoma,0.5706521739130435,184,0.5706521739130435,none,none,none,0.0,,0.0,100.0
+Model B - Augmented,original,nv,Melanocytic nevi,0.8771228771228772,1001,0.8771228771228772,none,none,none,0.0,,0.0,100.0
+Model B - Augmented,original,vasc,Vascular lesions,0.782608695652174,23,0.782608695652174,none,none,none,0.0,,0.0,100.0
+Model A - Baseline,brightness_decrease_mild,akiec,Actinic keratoses,0.4626865671641791,67,0.7164179104477612,brightness,mild,decrease,0.1,0.9,25.373134328358205,64.58333333333334
+Model A - Baseline,brightness_decrease_mild,bcc,Basal cell carcinoma,0.5204081632653061,98,0.6326530612244898,brightness,mild,decrease,0.1,0.9,11.22448979591837,82.25806451612902
+Model A - Baseline,brightness_decrease_mild,bkl,Benign keratosis-like lesions,0.754601226993865,163,0.6625766871165644,brightness,mild,decrease,0.1,0.9,-9.202453987730063,113.88888888888889
+Model A - Baseline,brightness_decrease_mild,df,Dermatofibroma,0.6923076923076923,13,0.7692307692307693,brightness,mild,decrease,0.1,0.9,7.692307692307699,89.99999999999999
+Model A - Baseline,brightness_decrease_mild,mel,Melanoma,0.47282608695652173,184,0.5543478260869565,brightness,mild,decrease,0.1,0.9,8.15217391304348,85.29411764705883
+Model A - Baseline,brightness_decrease_mild,nv,Melanocytic nevi,0.8461538461538461,1001,0.8431568431568431,brightness,mild,decrease,0.1,0.9,-0.29970029970030065,100.35545023696683
+Model A - Baseline,brightness_decrease_mild,vasc,Vascular lesions,0.8695652173913043,23,0.8695652173913043,brightness,mild,decrease,0.1,0.9,0.0,100.0
+Model B - Augmented,brightness_decrease_mild,akiec,Actinic keratoses,0.5522388059701493,67,0.7611940298507462,brightness,mild,decrease,0.1,0.9,20.895522388059696,72.54901960784315
+Model B - Augmented,brightness_decrease_mild,bcc,Basal cell carcinoma,0.6530612244897959,98,0.6326530612244898,brightness,mild,decrease,0.1,0.9,-2.0408163265306034,103.22580645161288
+Model B - Augmented,brightness_decrease_mild,bkl,Benign keratosis-like lesions,0.6503067484662577,163,0.6748466257668712,brightness,mild,decrease,0.1,0.9,2.4539877300613466,96.36363636363637
+Model B - Augmented,brightness_decrease_mild,df,Dermatofibroma,0.7692307692307693,13,0.8461538461538461,brightness,mild,decrease,0.1,0.9,7.692307692307687,90.90909090909092
+Model B - Augmented,brightness_decrease_mild,mel,Melanoma,0.5978260869565217,184,0.5706521739130435,brightness,mild,decrease,0.1,0.9,-2.717391304347827,104.76190476190477
+Model B - Augmented,brightness_decrease_mild,nv,Melanocytic nevi,0.8671328671328671,1001,0.8771228771228772,brightness,mild,decrease,0.1,0.9,0.9990009990010096,98.86104783599087
+Model B - Augmented,brightness_decrease_mild,vasc,Vascular lesions,0.8695652173913043,23,0.782608695652174,brightness,mild,decrease,0.1,0.9,-8.695652173913038,111.1111111111111
+Model A - Baseline,brightness_increase_mild,akiec,Actinic keratoses,0.8805970149253731,67,0.7164179104477612,brightness,mild,increase,0.1,1.1,-16.417910447761198,122.91666666666667
+Model A - Baseline,brightness_increase_mild,bcc,Basal cell carcinoma,0.6122448979591837,98,0.6326530612244898,brightness,mild,increase,0.1,1.1,2.0408163265306145,96.77419354838709
+Model A - Baseline,brightness_increase_mild,bkl,Benign keratosis-like lesions,0.5460122699386503,163,0.6625766871165644,brightness,mild,increase,0.1,1.1,11.65644171779141,82.4074074074074
+Model A - Baseline,brightness_increase_mild,df,Dermatofibroma,0.8461538461538461,13,0.7692307692307693,brightness,mild,increase,0.1,1.1,-7.692307692307687,109.99999999999999
+Model A - Baseline,brightness_increase_mild,mel,Melanoma,0.5434782608695652,184,0.5543478260869565,brightness,mild,increase,0.1,1.1,1.0869565217391353,98.0392156862745
+Model A - Baseline,brightness_increase_mild,nv,Melanocytic nevi,0.8301698301698301,1001,0.8431568431568431,brightness,mild,increase,0.1,1.1,1.2987012987012991,98.45971563981043
+Model A - Baseline,brightness_increase_mild,vasc,Vascular lesions,0.8260869565217391,23,0.8695652173913043,brightness,mild,increase,0.1,1.1,4.347826086956519,95.0
+Model B - Augmented,brightness_increase_mild,akiec,Actinic keratoses,0.7611940298507462,67,0.7611940298507462,brightness,mild,increase,0.1,1.1,0.0,100.0
+Model B - Augmented,brightness_increase_mild,bcc,Basal cell carcinoma,0.6836734693877551,98,0.6326530612244898,brightness,mild,increase,0.1,1.1,-5.102040816326525,108.06451612903226
+Model B - Augmented,brightness_increase_mild,bkl,Benign keratosis-like lesions,0.6625766871165644,163,0.6748466257668712,brightness,mild,increase,0.1,1.1,1.2269938650306789,98.18181818181819
+Model B - Augmented,brightness_increase_mild,df,Dermatofibroma,0.8461538461538461,13,0.8461538461538461,brightness,mild,increase,0.1,1.1,0.0,100.0
+Model B - Augmented,brightness_increase_mild,mel,Melanoma,0.5380434782608695,184,0.5706521739130435,brightness,mild,increase,0.1,1.1,3.2608695652173947,94.28571428571428
+Model B - Augmented,brightness_increase_mild,nv,Melanocytic nevi,0.8701298701298701,1001,0.8771228771228772,brightness,mild,increase,0.1,1.1,0.6993006993007089,99.2027334851936
+Model B - Augmented,brightness_increase_mild,vasc,Vascular lesions,0.7391304347826086,23,0.782608695652174,brightness,mild,increase,0.1,1.1,4.34782608695653,94.44444444444443
+Model A - Baseline,brightness_decrease_moderate,akiec,Actinic keratoses,0.14925373134328357,67,0.7164179104477612,brightness,moderate,decrease,0.25,0.75,56.71641791044776,20.833333333333332
+Model A - Baseline,brightness_decrease_moderate,bcc,Basal cell carcinoma,0.20408163265306123,98,0.6326530612244898,brightness,moderate,decrease,0.25,0.75,42.85714285714286,32.25806451612903
+Model A - Baseline,brightness_decrease_moderate,bkl,Benign keratosis-like lesions,0.8343558282208589,163,0.6625766871165644,brightness,moderate,decrease,0.25,0.75,-17.177914110429448,125.92592592592592
+Model A - Baseline,brightness_decrease_moderate,df,Dermatofibroma,0.46153846153846156,13,0.7692307692307693,brightness,moderate,decrease,0.25,0.75,30.76923076923077,60.0
+Model A - Baseline,brightness_decrease_moderate,mel,Melanoma,0.33152173913043476,184,0.5543478260869565,brightness,moderate,decrease,0.25,0.75,22.28260869565218,59.80392156862745
+Model A - Baseline,brightness_decrease_moderate,nv,Melanocytic nevi,0.8481518481518482,1001,0.8431568431568431,brightness,moderate,decrease,0.25,0.75,-0.4995004995005048,100.59241706161137
+Model A - Baseline,brightness_decrease_moderate,vasc,Vascular lesions,0.8695652173913043,23,0.8695652173913043,brightness,moderate,decrease,0.25,0.75,0.0,100.0
+Model B - Augmented,brightness_decrease_moderate,akiec,Actinic keratoses,0.3880597014925373,67,0.7611940298507462,brightness,moderate,decrease,0.25,0.75,37.31343283582089,50.980392156862756
+Model B - Augmented,brightness_decrease_moderate,bcc,Basal cell carcinoma,0.5,98,0.6326530612244898,brightness,moderate,decrease,0.25,0.75,13.265306122448983,79.03225806451613
+Model B - Augmented,brightness_decrease_moderate,bkl,Benign keratosis-like lesions,0.6748466257668712,163,0.6748466257668712,brightness,moderate,decrease,0.25,0.75,0.0,100.0
+Model B - Augmented,brightness_decrease_moderate,df,Dermatofibroma,0.6923076923076923,13,0.8461538461538461,brightness,moderate,decrease,0.25,0.75,15.384615384615385,81.81818181818181
+Model B - Augmented,brightness_decrease_moderate,mel,Melanoma,0.592391304347826,184,0.5706521739130435,brightness,moderate,decrease,0.25,0.75,-2.1739130434782594,103.80952380952382
+Model B - Augmented,brightness_decrease_moderate,nv,Melanocytic nevi,0.8701298701298701,1001,0.8771228771228772,brightness,moderate,decrease,0.25,0.75,0.6993006993007089,99.2027334851936
+Model B - Augmented,brightness_decrease_moderate,vasc,Vascular lesions,0.8695652173913043,23,0.782608695652174,brightness,moderate,decrease,0.25,0.75,-8.695652173913038,111.1111111111111
+Model A - Baseline,brightness_increase_moderate,akiec,Actinic keratoses,0.9552238805970149,67,0.7164179104477612,brightness,moderate,increase,0.25,1.25,-23.880597014925375,133.33333333333334
+Model A - Baseline,brightness_increase_moderate,bcc,Basal cell carcinoma,0.5510204081632653,98,0.6326530612244898,brightness,moderate,increase,0.25,1.25,8.163265306122458,87.09677419354837
+Model A - Baseline,brightness_increase_moderate,bkl,Benign keratosis-like lesions,0.22699386503067484,163,0.6625766871165644,brightness,moderate,increase,0.25,1.25,43.55828220858895,34.25925925925926
+Model A - Baseline,brightness_increase_moderate,df,Dermatofibroma,0.8461538461538461,13,0.7692307692307693,brightness,moderate,increase,0.25,1.25,-7.692307692307687,109.99999999999999
+Model A - Baseline,brightness_increase_moderate,mel,Melanoma,0.4673913043478261,184,0.5543478260869565,brightness,moderate,increase,0.25,1.25,8.695652173913043,84.31372549019608
+Model A - Baseline,brightness_increase_moderate,nv,Melanocytic nevi,0.8291708291708292,1001,0.8431568431568431,brightness,moderate,increase,0.25,1.25,1.3986013986013957,98.34123222748815
+Model A - Baseline,brightness_increase_moderate,vasc,Vascular lesions,0.8695652173913043,23,0.8695652173913043,brightness,moderate,increase,0.25,1.25,0.0,100.0
+Model B - Augmented,brightness_increase_moderate,akiec,Actinic keratoses,0.7761194029850746,67,0.7611940298507462,brightness,moderate,increase,0.25,1.25,-1.4925373134328401,101.96078431372551
+Model B - Augmented,brightness_increase_moderate,bcc,Basal cell carcinoma,0.6836734693877551,98,0.6326530612244898,brightness,moderate,increase,0.25,1.25,-5.102040816326525,108.06451612903226
+Model B - Augmented,brightness_increase_moderate,bkl,Benign keratosis-like lesions,0.6503067484662577,163,0.6748466257668712,brightness,moderate,increase,0.25,1.25,2.4539877300613466,96.36363636363637
+Model B - Augmented,brightness_increase_moderate,df,Dermatofibroma,0.6923076923076923,13,0.8461538461538461,brightness,moderate,increase,0.25,1.25,15.384615384615385,81.81818181818181
+Model B - Augmented,brightness_increase_moderate,mel,Melanoma,0.4782608695652174,184,0.5706521739130435,brightness,moderate,increase,0.25,1.25,9.239130434782606,83.80952380952381
+Model B - Augmented,brightness_increase_moderate,nv,Melanocytic nevi,0.8801198801198801,1001,0.8771228771228772,brightness,moderate,increase,0.25,1.25,-0.29970029970028955,100.34168564920272
+Model B - Augmented,brightness_increase_moderate,vasc,Vascular lesions,0.7391304347826086,23,0.782608695652174,brightness,moderate,increase,0.25,1.25,4.34782608695653,94.44444444444443
+Model A - Baseline,brightness_decrease_severe,akiec,Actinic keratoses,0.0,67,0.7164179104477612,brightness,severe,decrease,0.4,0.6,71.64179104477611,0.0
+Model A - Baseline,brightness_decrease_severe,bcc,Basal cell carcinoma,0.02040816326530612,98,0.6326530612244898,brightness,severe,decrease,0.4,0.6,61.224489795918366,3.2258064516129026
+Model A - Baseline,brightness_decrease_severe,bkl,Benign keratosis-like lesions,0.5460122699386503,163,0.6625766871165644,brightness,severe,decrease,0.4,0.6,11.65644171779141,82.4074074074074
+Model A - Baseline,brightness_decrease_severe,df,Dermatofibroma,0.0,13,0.7692307692307693,brightness,severe,decrease,0.4,0.6,76.92307692307693,0.0
+Model A - Baseline,brightness_decrease_severe,mel,Melanoma,0.14130434782608695,184,0.5543478260869565,brightness,severe,decrease,0.4,0.6,41.30434782608696,25.49019607843137
+Model A - Baseline,brightness_decrease_severe,nv,Melanocytic nevi,0.8981018981018981,1001,0.8431568431568431,brightness,severe,decrease,0.4,0.6,-5.494505494505497,106.51658767772511
+Model A - Baseline,brightness_decrease_severe,vasc,Vascular lesions,0.34782608695652173,23,0.8695652173913043,brightness,severe,decrease,0.4,0.6,52.17391304347826,40.0
+Model B - Augmented,brightness_decrease_severe,akiec,Actinic keratoses,0.13432835820895522,67,0.7611940298507462,brightness,severe,decrease,0.4,0.6,62.68656716417911,17.647058823529413
+Model B - Augmented,brightness_decrease_severe,bcc,Basal cell carcinoma,0.2653061224489796,98,0.6326530612244898,brightness,severe,decrease,0.4,0.6,36.734693877551024,41.935483870967744
+Model B - Augmented,brightness_decrease_severe,bkl,Benign keratosis-like lesions,0.5276073619631901,163,0.6748466257668712,brightness,severe,decrease,0.4,0.6,14.723926380368102,78.18181818181817
+Model B - Augmented,brightness_decrease_severe,df,Dermatofibroma,0.38461538461538464,13,0.8461538461538461,brightness,severe,decrease,0.4,0.6,46.15384615384615,45.45454545454546
+Model B - Augmented,brightness_decrease_severe,mel,Melanoma,0.6032608695652174,184,0.5706521739130435,brightness,severe,decrease,0.4,0.6,-3.2608695652173947,105.71428571428572
+Model B - Augmented,brightness_decrease_severe,nv,Melanocytic nevi,0.8711288711288712,1001,0.8771228771228772,brightness,severe,decrease,0.4,0.6,0.5994005994006013,99.31662870159454
+Model B - Augmented,brightness_decrease_severe,vasc,Vascular lesions,0.6086956521739131,23,0.782608695652174,brightness,severe,decrease,0.4,0.6,17.391304347826086,77.77777777777779
+Model A - Baseline,brightness_increase_severe,akiec,Actinic keratoses,0.835820895522388,67,0.7164179104477612,brightness,severe,increase,0.4,1.4,-11.940298507462687,116.66666666666667
+Model A - Baseline,brightness_increase_severe,bcc,Basal cell carcinoma,0.3877551020408163,98,0.6326530612244898,brightness,severe,increase,0.4,1.4,24.489795918367353,61.29032258064515
+Model A - Baseline,brightness_increase_severe,bkl,Benign keratosis-like lesions,0.15337423312883436,163,0.6625766871165644,brightness,severe,increase,0.4,1.4,50.920245398773,23.148148148148152
+Model A - Baseline,brightness_increase_severe,df,Dermatofibroma,0.6153846153846154,13,0.7692307692307693,brightness,severe,increase,0.4,1.4,15.384615384615385,80.0
+Model A - Baseline,brightness_increase_severe,mel,Melanoma,0.40217391304347827,184,0.5543478260869565,brightness,severe,increase,0.4,1.4,15.217391304347828,72.54901960784314
+Model A - Baseline,brightness_increase_severe,nv,Melanocytic nevi,0.8051948051948052,1001,0.8431568431568431,brightness,severe,increase,0.4,1.4,3.79620379620379,95.49763033175356
+Model A - Baseline,brightness_increase_severe,vasc,Vascular lesions,0.8695652173913043,23,0.8695652173913043,brightness,severe,increase,0.4,1.4,0.0,100.0
+Model B - Augmented,brightness_increase_severe,akiec,Actinic keratoses,0.6716417910447762,67,0.7611940298507462,brightness,severe,increase,0.4,1.4,8.955223880597007,88.23529411764707
+Model B - Augmented,brightness_increase_severe,bcc,Basal cell carcinoma,0.6122448979591837,98,0.6326530612244898,brightness,severe,increase,0.4,1.4,2.0408163265306145,96.77419354838709
+Model B - Augmented,brightness_increase_severe,bkl,Benign keratosis-like lesions,0.6503067484662577,163,0.6748466257668712,brightness,severe,increase,0.4,1.4,2.4539877300613466,96.36363636363637
+Model B - Augmented,brightness_increase_severe,df,Dermatofibroma,0.5384615384615384,13,0.8461538461538461,brightness,severe,increase,0.4,1.4,30.76923076923077,63.63636363636363
+Model B - Augmented,brightness_increase_severe,mel,Melanoma,0.3858695652173913,184,0.5706521739130435,brightness,severe,increase,0.4,1.4,18.478260869565215,67.61904761904762
+Model B - Augmented,brightness_increase_severe,nv,Melanocytic nevi,0.8721278721278721,1001,0.8771228771228772,brightness,severe,increase,0.4,1.4,0.4995004995005048,99.43052391799544
+Model B - Augmented,brightness_increase_severe,vasc,Vascular lesions,0.6086956521739131,23,0.782608695652174,brightness,severe,increase,0.4,1.4,17.391304347826086,77.77777777777779
+Model A - Baseline,contrast_decrease_mild,akiec,Actinic keratoses,0.6567164179104478,67,0.7164179104477612,contrast,mild,decrease,0.1,0.9,5.970149253731338,91.66666666666667
+Model A - Baseline,contrast_decrease_mild,bcc,Basal cell carcinoma,0.6326530612244898,98,0.6326530612244898,contrast,mild,decrease,0.1,0.9,0.0,100.0
+Model A - Baseline,contrast_decrease_mild,bkl,Benign keratosis-like lesions,0.7423312883435583,163,0.6625766871165644,contrast,mild,decrease,0.1,0.9,-7.9754601226993955,112.03703703703705
+Model A - Baseline,contrast_decrease_mild,df,Dermatofibroma,0.7692307692307693,13,0.7692307692307693,contrast,mild,decrease,0.1,0.9,0.0,100.0
+Model A - Baseline,contrast_decrease_mild,mel,Melanoma,0.42934782608695654,184,0.5543478260869565,contrast,mild,decrease,0.1,0.9,12.5,77.45098039215686
+Model A - Baseline,contrast_decrease_mild,nv,Melanocytic nevi,0.8651348651348651,1001,0.8431568431568431,contrast,mild,decrease,0.1,0.9,-2.197802197802201,102.60663507109004
+Model A - Baseline,contrast_decrease_mild,vasc,Vascular lesions,0.782608695652174,23,0.8695652173913043,contrast,mild,decrease,0.1,0.9,8.695652173913038,90.0
+Model B - Augmented,contrast_decrease_mild,akiec,Actinic keratoses,0.746268656716418,67,0.7611940298507462,contrast,mild,decrease,0.1,0.9,1.492537313432829,98.03921568627452
+Model B - Augmented,contrast_decrease_mild,bcc,Basal cell carcinoma,0.6836734693877551,98,0.6326530612244898,contrast,mild,decrease,0.1,0.9,-5.102040816326525,108.06451612903226
+Model B - Augmented,contrast_decrease_mild,bkl,Benign keratosis-like lesions,0.7177914110429447,163,0.6748466257668712,contrast,mild,decrease,0.1,0.9,-4.294478527607359,106.36363636363635
+Model B - Augmented,contrast_decrease_mild,df,Dermatofibroma,0.8461538461538461,13,0.8461538461538461,contrast,mild,decrease,0.1,0.9,0.0,100.0
+Model B - Augmented,contrast_decrease_mild,mel,Melanoma,0.5380434782608695,184,0.5706521739130435,contrast,mild,decrease,0.1,0.9,3.2608695652173947,94.28571428571428
+Model B - Augmented,contrast_decrease_mild,nv,Melanocytic nevi,0.8931068931068931,1001,0.8771228771228772,contrast,mild,decrease,0.1,0.9,-1.5984015984015887,101.82232346241457
+Model B - Augmented,contrast_decrease_mild,vasc,Vascular lesions,0.7391304347826086,23,0.782608695652174,contrast,mild,decrease,0.1,0.9,4.34782608695653,94.44444444444443
+Model A - Baseline,contrast_increase_mild,akiec,Actinic keratoses,0.7313432835820896,67,0.7164179104477612,contrast,mild,increase,0.1,1.1,-1.4925373134328401,102.08333333333334
+Model A - Baseline,contrast_increase_mild,bcc,Basal cell carcinoma,0.5714285714285714,98,0.6326530612244898,contrast,mild,increase,0.1,1.1,6.1224489795918435,90.32258064516128
+Model A - Baseline,contrast_increase_mild,bkl,Benign keratosis-like lesions,0.5950920245398773,163,0.6625766871165644,contrast,mild,increase,0.1,1.1,6.7484662576687064,89.81481481481482
+Model A - Baseline,contrast_increase_mild,df,Dermatofibroma,0.7692307692307693,13,0.7692307692307693,contrast,mild,increase,0.1,1.1,0.0,100.0
+Model A - Baseline,contrast_increase_mild,mel,Melanoma,0.6684782608695652,184,0.5543478260869565,contrast,mild,increase,0.1,1.1,-11.413043478260864,120.58823529411764
+Model A - Baseline,contrast_increase_mild,nv,Melanocytic nevi,0.8041958041958042,1001,0.8431568431568431,contrast,mild,increase,0.1,1.1,3.8961038961038974,95.37914691943128
+Model A - Baseline,contrast_increase_mild,vasc,Vascular lesions,0.9565217391304348,23,0.8695652173913043,contrast,mild,increase,0.1,1.1,-8.695652173913048,110.00000000000001
+Model B - Augmented,contrast_increase_mild,akiec,Actinic keratoses,0.7313432835820896,67,0.7611940298507462,contrast,mild,increase,0.1,1.1,2.985074626865669,96.07843137254902
+Model B - Augmented,contrast_increase_mild,bcc,Basal cell carcinoma,0.6326530612244898,98,0.6326530612244898,contrast,mild,increase,0.1,1.1,0.0,100.0
+Model B - Augmented,contrast_increase_mild,bkl,Benign keratosis-like lesions,0.6319018404907976,163,0.6748466257668712,contrast,mild,increase,0.1,1.1,4.294478527607359,93.63636363636364
+Model B - Augmented,contrast_increase_mild,df,Dermatofibroma,0.6923076923076923,13,0.8461538461538461,contrast,mild,increase,0.1,1.1,15.384615384615385,81.81818181818181
+Model B - Augmented,contrast_increase_mild,mel,Melanoma,0.6141304347826086,184,0.5706521739130435,contrast,mild,increase,0.1,1.1,-4.347826086956519,107.61904761904762
+Model B - Augmented,contrast_increase_mild,nv,Melanocytic nevi,0.8521478521478522,1001,0.8771228771228772,contrast,mild,increase,0.1,1.1,2.4975024975025018,97.15261958997722
+Model B - Augmented,contrast_increase_mild,vasc,Vascular lesions,0.8260869565217391,23,0.782608695652174,contrast,mild,increase,0.1,1.1,-4.347826086956519,105.55555555555556
+Model A - Baseline,contrast_decrease_moderate,akiec,Actinic keratoses,0.4925373134328358,67,0.7164179104477612,contrast,moderate,decrease,0.25,0.75,22.388059701492537,68.75
+Model A - Baseline,contrast_decrease_moderate,bcc,Basal cell carcinoma,0.6224489795918368,98,0.6326530612244898,contrast,moderate,decrease,0.25,0.75,1.0204081632653073,98.38709677419355
+Model A - Baseline,contrast_decrease_moderate,bkl,Benign keratosis-like lesions,0.7791411042944786,163,0.6625766871165644,contrast,moderate,decrease,0.25,0.75,-11.656441717791422,117.59259259259261
+Model A - Baseline,contrast_decrease_moderate,df,Dermatofibroma,0.8461538461538461,13,0.7692307692307693,contrast,moderate,decrease,0.25,0.75,-7.692307692307687,109.99999999999999
+Model A - Baseline,contrast_decrease_moderate,mel,Melanoma,0.24456521739130435,184,0.5543478260869565,contrast,moderate,decrease,0.25,0.75,30.978260869565222,44.11764705882353
+Model A - Baseline,contrast_decrease_moderate,nv,Melanocytic nevi,0.8531468531468531,1001,0.8431568431568431,contrast,moderate,decrease,0.25,0.75,-0.9990009990009985,101.18483412322274
+Model A - Baseline,contrast_decrease_moderate,vasc,Vascular lesions,0.6956521739130435,23,0.8695652173913043,contrast,moderate,decrease,0.25,0.75,17.391304347826086,80.0
+Model B - Augmented,contrast_decrease_moderate,akiec,Actinic keratoses,0.7164179104477612,67,0.7611940298507462,contrast,moderate,decrease,0.25,0.75,4.477611940298509,94.11764705882352
+Model B - Augmented,contrast_decrease_moderate,bcc,Basal cell carcinoma,0.6938775510204082,98,0.6326530612244898,contrast,moderate,decrease,0.25,0.75,-6.122448979591832,109.6774193548387
+Model B - Augmented,contrast_decrease_moderate,bkl,Benign keratosis-like lesions,0.7730061349693251,163,0.6748466257668712,contrast,moderate,decrease,0.25,0.75,-9.815950920245397,114.54545454545455
+Model B - Augmented,contrast_decrease_moderate,df,Dermatofibroma,0.8461538461538461,13,0.8461538461538461,contrast,moderate,decrease,0.25,0.75,0.0,100.0
+Model B - Augmented,contrast_decrease_moderate,mel,Melanoma,0.375,184,0.5706521739130435,contrast,moderate,decrease,0.25,0.75,19.565217391304344,65.71428571428571
+Model B - Augmented,contrast_decrease_moderate,nv,Melanocytic nevi,0.9140859140859141,1001,0.8771228771228772,contrast,moderate,decrease,0.25,0.75,-3.6963036963036933,104.2141230068337
+Model B - Augmented,contrast_decrease_moderate,vasc,Vascular lesions,0.7391304347826086,23,0.782608695652174,contrast,moderate,decrease,0.25,0.75,4.34782608695653,94.44444444444443
+Model A - Baseline,contrast_increase_moderate,akiec,Actinic keratoses,0.7611940298507462,67,0.7164179104477612,contrast,moderate,increase,0.25,1.25,-4.477611940298509,106.25
+Model A - Baseline,contrast_increase_moderate,bcc,Basal cell carcinoma,0.4897959183673469,98,0.6326530612244898,contrast,moderate,increase,0.25,1.25,14.28571428571429,77.41935483870968
+Model A - Baseline,contrast_increase_moderate,bkl,Benign keratosis-like lesions,0.4723926380368098,163,0.6625766871165644,contrast,moderate,increase,0.25,1.25,19.018404907975455,71.2962962962963
+Model A - Baseline,contrast_increase_moderate,df,Dermatofibroma,0.6923076923076923,13,0.7692307692307693,contrast,moderate,increase,0.25,1.25,7.692307692307699,89.99999999999999
+Model A - Baseline,contrast_increase_moderate,mel,Melanoma,0.7445652173913043,184,0.5543478260869565,contrast,moderate,increase,0.25,1.25,-19.021739130434778,134.31372549019608
+Model A - Baseline,contrast_increase_moderate,nv,Melanocytic nevi,0.7512487512487512,1001,0.8431568431568431,contrast,moderate,increase,0.25,1.25,9.19080919080919,89.0995260663507
+Model A - Baseline,contrast_increase_moderate,vasc,Vascular lesions,0.9565217391304348,23,0.8695652173913043,contrast,moderate,increase,0.25,1.25,-8.695652173913048,110.00000000000001
+Model B - Augmented,contrast_increase_moderate,akiec,Actinic keratoses,0.6567164179104478,67,0.7611940298507462,contrast,moderate,increase,0.25,1.25,10.447761194029848,86.27450980392157
+Model B - Augmented,contrast_increase_moderate,bcc,Basal cell carcinoma,0.6020408163265306,98,0.6326530612244898,contrast,moderate,increase,0.25,1.25,3.0612244897959218,95.16129032258064
+Model B - Augmented,contrast_increase_moderate,bkl,Benign keratosis-like lesions,0.588957055214724,163,0.6748466257668712,contrast,moderate,increase,0.25,1.25,8.588957055214719,87.27272727272728
+Model B - Augmented,contrast_increase_moderate,df,Dermatofibroma,0.6923076923076923,13,0.8461538461538461,contrast,moderate,increase,0.25,1.25,15.384615384615385,81.81818181818181
+Model B - Augmented,contrast_increase_moderate,mel,Melanoma,0.6739130434782609,184,0.5706521739130435,contrast,moderate,increase,0.25,1.25,-10.32608695652174,118.0952380952381
+Model B - Augmented,contrast_increase_moderate,nv,Melanocytic nevi,0.8081918081918081,1001,0.8771228771228772,contrast,moderate,increase,0.25,1.25,6.8931068931069035,92.14123006833712
+Model B - Augmented,contrast_increase_moderate,vasc,Vascular lesions,0.9130434782608695,23,0.782608695652174,contrast,moderate,increase,0.25,1.25,-13.043478260869556,116.66666666666666
+Model A - Baseline,contrast_decrease_severe,akiec,Actinic keratoses,0.40298507462686567,67,0.7164179104477612,contrast,severe,decrease,0.4,0.6,31.343283582089548,56.25
+Model A - Baseline,contrast_decrease_severe,bcc,Basal cell carcinoma,0.5816326530612245,98,0.6326530612244898,contrast,severe,decrease,0.4,0.6,5.102040816326536,91.93548387096774
+Model A - Baseline,contrast_decrease_severe,bkl,Benign keratosis-like lesions,0.7914110429447853,163,0.6625766871165644,contrast,severe,decrease,0.4,0.6,-12.88343558282209,119.44444444444444
+Model A - Baseline,contrast_decrease_severe,df,Dermatofibroma,0.8461538461538461,13,0.7692307692307693,contrast,severe,decrease,0.4,0.6,-7.692307692307687,109.99999999999999
+Model A - Baseline,contrast_decrease_severe,mel,Melanoma,0.09239130434782608,184,0.5543478260869565,contrast,severe,decrease,0.4,0.6,46.19565217391305,16.666666666666664
+Model A - Baseline,contrast_decrease_severe,nv,Melanocytic nevi,0.7982017982017982,1001,0.8431568431568431,contrast,severe,decrease,0.4,0.6,4.495504495504498,94.66824644549763
+Model A - Baseline,contrast_decrease_severe,vasc,Vascular lesions,0.6956521739130435,23,0.8695652173913043,contrast,severe,decrease,0.4,0.6,17.391304347826086,80.0
+Model B - Augmented,contrast_decrease_severe,akiec,Actinic keratoses,0.6417910447761194,67,0.7611940298507462,contrast,severe,decrease,0.4,0.6,11.940298507462687,84.31372549019608
+Model B - Augmented,contrast_decrease_severe,bcc,Basal cell carcinoma,0.6326530612244898,98,0.6326530612244898,contrast,severe,decrease,0.4,0.6,0.0,100.0
+Model B - Augmented,contrast_decrease_severe,bkl,Benign keratosis-like lesions,0.7361963190184049,163,0.6748466257668712,contrast,severe,decrease,0.4,0.6,-6.134969325153373,109.09090909090908
+Model B - Augmented,contrast_decrease_severe,df,Dermatofibroma,0.7692307692307693,13,0.8461538461538461,contrast,severe,decrease,0.4,0.6,7.692307692307687,90.90909090909092
+Model B - Augmented,contrast_decrease_severe,mel,Melanoma,0.24456521739130435,184,0.5706521739130435,contrast,severe,decrease,0.4,0.6,32.608695652173914,42.85714285714286
+Model B - Augmented,contrast_decrease_severe,nv,Melanocytic nevi,0.9340659340659341,1001,0.8771228771228772,contrast,severe,decrease,0.4,0.6,-5.69430569430569,106.49202733485193
+Model B - Augmented,contrast_decrease_severe,vasc,Vascular lesions,0.6521739130434783,23,0.782608695652174,contrast,severe,decrease,0.4,0.6,13.043478260869568,83.33333333333333
+Model A - Baseline,contrast_increase_severe,akiec,Actinic keratoses,0.7910447761194029,67,0.7164179104477612,contrast,severe,increase,0.4,1.4,-7.462686567164178,110.41666666666667
+Model A - Baseline,contrast_increase_severe,bcc,Basal cell carcinoma,0.42857142857142855,98,0.6326530612244898,contrast,severe,increase,0.4,1.4,20.40816326530613,67.74193548387096
+Model A - Baseline,contrast_increase_severe,bkl,Benign keratosis-like lesions,0.3803680981595092,163,0.6625766871165644,contrast,severe,increase,0.4,1.4,28.220858895705515,57.40740740740742
+Model A - Baseline,contrast_increase_severe,df,Dermatofibroma,0.7692307692307693,13,0.7692307692307693,contrast,severe,increase,0.4,1.4,0.0,100.0
+Model A - Baseline,contrast_increase_severe,mel,Melanoma,0.8315217391304348,184,0.5543478260869565,contrast,severe,increase,0.4,1.4,-27.717391304347828,150.0
+Model A - Baseline,contrast_increase_severe,nv,Melanocytic nevi,0.7032967032967034,1001,0.8431568431568431,contrast,severe,increase,0.4,1.4,13.98601398601398,83.41232227488152
+Model A - Baseline,contrast_increase_severe,vasc,Vascular lesions,1.0,23,0.8695652173913043,contrast,severe,increase,0.4,1.4,-13.043478260869568,115.00000000000001
+Model B - Augmented,contrast_increase_severe,akiec,Actinic keratoses,0.6716417910447762,67,0.7611940298507462,contrast,severe,increase,0.4,1.4,8.955223880597007,88.23529411764707
+Model B - Augmented,contrast_increase_severe,bcc,Basal cell carcinoma,0.5612244897959183,98,0.6326530612244898,contrast,severe,increase,0.4,1.4,7.142857142857151,88.70967741935483
+Model B - Augmented,contrast_increase_severe,bkl,Benign keratosis-like lesions,0.5521472392638037,163,0.6748466257668712,contrast,severe,increase,0.4,1.4,12.269938650306745,81.81818181818183
+Model B - Augmented,contrast_increase_severe,df,Dermatofibroma,0.6923076923076923,13,0.8461538461538461,contrast,severe,increase,0.4,1.4,15.384615384615385,81.81818181818181
+Model B - Augmented,contrast_increase_severe,mel,Melanoma,0.7282608695652174,184,0.5706521739130435,contrast,severe,increase,0.4,1.4,-15.760869565217394,127.61904761904763
+Model B - Augmented,contrast_increase_severe,nv,Melanocytic nevi,0.7872127872127872,1001,0.8771228771228772,contrast,severe,increase,0.4,1.4,8.991008991008997,89.74943052391798
+Model B - Augmented,contrast_increase_severe,vasc,Vascular lesions,0.9130434782608695,23,0.782608695652174,contrast,severe,increase,0.4,1.4,-13.043478260869556,116.66666666666666
+Model A - Baseline,saturation_decrease_mild,akiec,Actinic keratoses,0.7014925373134329,67,0.7164179104477612,saturation,mild,decrease,0.1,0.9,1.492537313432829,97.91666666666667
+Model A - Baseline,saturation_decrease_mild,bcc,Basal cell carcinoma,0.673469387755102,98,0.6326530612244898,saturation,mild,decrease,0.1,0.9,-4.081632653061218,106.4516129032258
+Model A - Baseline,saturation_decrease_mild,bkl,Benign keratosis-like lesions,0.7177914110429447,163,0.6625766871165644,saturation,mild,decrease,0.1,0.9,-5.521472392638039,108.33333333333333
+Model A - Baseline,saturation_decrease_mild,df,Dermatofibroma,0.7692307692307693,13,0.7692307692307693,saturation,mild,decrease,0.1,0.9,0.0,100.0
+Model A - Baseline,saturation_decrease_mild,mel,Melanoma,0.4891304347826087,184,0.5543478260869565,saturation,mild,decrease,0.1,0.9,6.521739130434784,88.23529411764706
+Model A - Baseline,saturation_decrease_mild,nv,Melanocytic nevi,0.8581418581418582,1001,0.8431568431568431,saturation,mild,decrease,0.1,0.9,-1.4985014985015033,101.77725118483414
+Model A - Baseline,saturation_decrease_mild,vasc,Vascular lesions,0.8260869565217391,23,0.8695652173913043,saturation,mild,decrease,0.1,0.9,4.347826086956519,95.0
+Model B - Augmented,saturation_decrease_mild,akiec,Actinic keratoses,0.6865671641791045,67,0.7611940298507462,saturation,mild,decrease,0.1,0.9,7.462686567164178,90.19607843137256
+Model B - Augmented,saturation_decrease_mild,bcc,Basal cell carcinoma,0.6836734693877551,98,0.6326530612244898,saturation,mild,decrease,0.1,0.9,-5.102040816326525,108.06451612903226
+Model B - Augmented,saturation_decrease_mild,bkl,Benign keratosis-like lesions,0.6993865030674846,163,0.6748466257668712,saturation,mild,decrease,0.1,0.9,-2.4539877300613466,103.63636363636364
+Model B - Augmented,saturation_decrease_mild,df,Dermatofibroma,0.8461538461538461,13,0.8461538461538461,saturation,mild,decrease,0.1,0.9,0.0,100.0
+Model B - Augmented,saturation_decrease_mild,mel,Melanoma,0.5597826086956522,184,0.5706521739130435,saturation,mild,decrease,0.1,0.9,1.0869565217391242,98.0952380952381
+Model B - Augmented,saturation_decrease_mild,nv,Melanocytic nevi,0.8811188811188811,1001,0.8771228771228772,saturation,mild,decrease,0.1,0.9,-0.39960039960039717,100.45558086560365
+Model B - Augmented,saturation_decrease_mild,vasc,Vascular lesions,0.7391304347826086,23,0.782608695652174,saturation,mild,decrease,0.1,0.9,4.34782608695653,94.44444444444443
+Model A - Baseline,saturation_increase_mild,akiec,Actinic keratoses,0.746268656716418,67,0.7164179104477612,saturation,mild,increase,0.1,1.1,-2.9850746268656803,104.16666666666667
+Model A - Baseline,saturation_increase_mild,bcc,Basal cell carcinoma,0.5612244897959183,98,0.6326530612244898,saturation,mild,increase,0.1,1.1,7.142857142857151,88.70967741935483
+Model A - Baseline,saturation_increase_mild,bkl,Benign keratosis-like lesions,0.6380368098159509,163,0.6625766871165644,saturation,mild,increase,0.1,1.1,2.4539877300613466,96.2962962962963
+Model A - Baseline,saturation_increase_mild,df,Dermatofibroma,0.7692307692307693,13,0.7692307692307693,saturation,mild,increase,0.1,1.1,0.0,100.0
+Model A - Baseline,saturation_increase_mild,mel,Melanoma,0.6086956521739131,184,0.5543478260869565,saturation,mild,increase,0.1,1.1,-5.434782608695654,109.80392156862746
+Model A - Baseline,saturation_increase_mild,nv,Melanocytic nevi,0.8311688311688312,1001,0.8431568431568431,saturation,mild,increase,0.1,1.1,1.1988011988011915,98.5781990521327
+Model A - Baseline,saturation_increase_mild,vasc,Vascular lesions,0.8695652173913043,23,0.8695652173913043,saturation,mild,increase,0.1,1.1,0.0,100.0
+Model B - Augmented,saturation_increase_mild,akiec,Actinic keratoses,0.7313432835820896,67,0.7611940298507462,saturation,mild,increase,0.1,1.1,2.985074626865669,96.07843137254902
+Model B - Augmented,saturation_increase_mild,bcc,Basal cell carcinoma,0.6224489795918368,98,0.6326530612244898,saturation,mild,increase,0.1,1.1,1.0204081632653073,98.38709677419355
+Model B - Augmented,saturation_increase_mild,bkl,Benign keratosis-like lesions,0.656441717791411,163,0.6748466257668712,saturation,mild,increase,0.1,1.1,1.8404907975460127,97.27272727272728
+Model B - Augmented,saturation_increase_mild,df,Dermatofibroma,0.8461538461538461,13,0.8461538461538461,saturation,mild,increase,0.1,1.1,0.0,100.0
+Model B - Augmented,saturation_increase_mild,mel,Melanoma,0.5978260869565217,184,0.5706521739130435,saturation,mild,increase,0.1,1.1,-2.717391304347827,104.76190476190477
+Model B - Augmented,saturation_increase_mild,nv,Melanocytic nevi,0.8681318681318682,1001,0.8771228771228772,saturation,mild,increase,0.1,1.1,0.899100899100902,98.9749430523918
+Model B - Augmented,saturation_increase_mild,vasc,Vascular lesions,0.8260869565217391,23,0.782608695652174,saturation,mild,increase,0.1,1.1,-4.347826086956519,105.55555555555556
+Model A - Baseline,saturation_decrease_moderate,akiec,Actinic keratoses,0.5671641791044776,67,0.7164179104477612,saturation,moderate,decrease,0.25,0.75,14.925373134328357,79.16666666666666
+Model A - Baseline,saturation_decrease_moderate,bcc,Basal cell carcinoma,0.7244897959183674,98,0.6326530612244898,saturation,moderate,decrease,0.25,0.75,-9.183673469387754,114.51612903225805
+Model A - Baseline,saturation_decrease_moderate,bkl,Benign keratosis-like lesions,0.7239263803680982,163,0.6625766871165644,saturation,moderate,decrease,0.25,0.75,-6.134969325153383,109.25925925925928
+Model A - Baseline,saturation_decrease_moderate,df,Dermatofibroma,0.7692307692307693,13,0.7692307692307693,saturation,moderate,decrease,0.25,0.75,0.0,100.0
+Model A - Baseline,saturation_decrease_moderate,mel,Melanoma,0.391304347826087,184,0.5543478260869565,saturation,moderate,decrease,0.25,0.75,16.304347826086957,70.58823529411765
+Model A - Baseline,saturation_decrease_moderate,nv,Melanocytic nevi,0.8531468531468531,1001,0.8431568431568431,saturation,moderate,decrease,0.25,0.75,-0.9990009990009985,101.18483412322274
+Model A - Baseline,saturation_decrease_moderate,vasc,Vascular lesions,0.6956521739130435,23,0.8695652173913043,saturation,moderate,decrease,0.25,0.75,17.391304347826086,80.0
+Model B - Augmented,saturation_decrease_moderate,akiec,Actinic keratoses,0.5373134328358209,67,0.7611940298507462,saturation,moderate,decrease,0.25,0.75,22.388059701492537,70.58823529411765
+Model B - Augmented,saturation_decrease_moderate,bcc,Basal cell carcinoma,0.7040816326530612,98,0.6326530612244898,saturation,moderate,decrease,0.25,0.75,-7.14285714285714,111.29032258064515
+Model B - Augmented,saturation_decrease_moderate,bkl,Benign keratosis-like lesions,0.7116564417177914,163,0.6748466257668712,saturation,moderate,decrease,0.25,0.75,-3.6809815950920255,105.45454545454544
+Model B - Augmented,saturation_decrease_moderate,df,Dermatofibroma,0.8461538461538461,13,0.8461538461538461,saturation,moderate,decrease,0.25,0.75,0.0,100.0
+Model B - Augmented,saturation_decrease_moderate,mel,Melanoma,0.5054347826086957,184,0.5706521739130435,saturation,moderate,decrease,0.25,0.75,6.521739130434778,88.57142857142858
+Model B - Augmented,saturation_decrease_moderate,nv,Melanocytic nevi,0.8941058941058941,1001,0.8771228771228772,saturation,moderate,decrease,0.25,0.75,-1.6983016983016963,101.93621867881548
+Model B - Augmented,saturation_decrease_moderate,vasc,Vascular lesions,0.5217391304347826,23,0.782608695652174,saturation,moderate,decrease,0.25,0.75,26.086956521739136,66.66666666666666
+Model A - Baseline,saturation_increase_moderate,akiec,Actinic keratoses,0.7910447761194029,67,0.7164179104477612,saturation,moderate,increase,0.25,1.25,-7.462686567164178,110.41666666666667
+Model A - Baseline,saturation_increase_moderate,bcc,Basal cell carcinoma,0.5408163265306123,98,0.6326530612244898,saturation,moderate,increase,0.25,1.25,9.183673469387754,85.48387096774194
+Model A - Baseline,saturation_increase_moderate,bkl,Benign keratosis-like lesions,0.588957055214724,163,0.6625766871165644,saturation,moderate,increase,0.25,1.25,7.36196319018404,88.8888888888889
+Model A - Baseline,saturation_increase_moderate,df,Dermatofibroma,0.6923076923076923,13,0.7692307692307693,saturation,moderate,increase,0.25,1.25,7.692307692307699,89.99999999999999
+Model A - Baseline,saturation_increase_moderate,mel,Melanoma,0.6467391304347826,184,0.5543478260869565,saturation,moderate,increase,0.25,1.25,-9.239130434782606,116.66666666666666
+Model A - Baseline,saturation_increase_moderate,nv,Melanocytic nevi,0.8071928071928072,1001,0.8431568431568431,saturation,moderate,increase,0.25,1.25,3.5964035964035967,95.73459715639811
+Model A - Baseline,saturation_increase_moderate,vasc,Vascular lesions,1.0,23,0.8695652173913043,saturation,moderate,increase,0.25,1.25,-13.043478260869568,115.00000000000001
+Model B - Augmented,saturation_increase_moderate,akiec,Actinic keratoses,0.7164179104477612,67,0.7611940298507462,saturation,moderate,increase,0.25,1.25,4.477611940298509,94.11764705882352
+Model B - Augmented,saturation_increase_moderate,bcc,Basal cell carcinoma,0.6326530612244898,98,0.6326530612244898,saturation,moderate,increase,0.25,1.25,0.0,100.0
+Model B - Augmented,saturation_increase_moderate,bkl,Benign keratosis-like lesions,0.6319018404907976,163,0.6748466257668712,saturation,moderate,increase,0.25,1.25,4.294478527607359,93.63636363636364
+Model B - Augmented,saturation_increase_moderate,df,Dermatofibroma,0.7692307692307693,13,0.8461538461538461,saturation,moderate,increase,0.25,1.25,7.692307692307687,90.90909090909092
+Model B - Augmented,saturation_increase_moderate,mel,Melanoma,0.6032608695652174,184,0.5706521739130435,saturation,moderate,increase,0.25,1.25,-3.2608695652173947,105.71428571428572
+Model B - Augmented,saturation_increase_moderate,nv,Melanocytic nevi,0.8511488511488512,1001,0.8771228771228772,saturation,moderate,increase,0.25,1.25,2.5974025974025983,97.03872437357631
+Model B - Augmented,saturation_increase_moderate,vasc,Vascular lesions,0.9565217391304348,23,0.782608695652174,saturation,moderate,increase,0.25,1.25,-17.391304347826086,122.22222222222221
+Model A - Baseline,saturation_decrease_severe,akiec,Actinic keratoses,0.4626865671641791,67,0.7164179104477612,saturation,severe,decrease,0.4,0.6,25.373134328358205,64.58333333333334
+Model A - Baseline,saturation_decrease_severe,bcc,Basal cell carcinoma,0.7346938775510204,98,0.6326530612244898,saturation,severe,decrease,0.4,0.6,-10.204081632653061,116.12903225806453
+Model A - Baseline,saturation_decrease_severe,bkl,Benign keratosis-like lesions,0.7300613496932515,163,0.6625766871165644,saturation,severe,decrease,0.4,0.6,-6.748466257668717,110.18518518518519
+Model A - Baseline,saturation_decrease_severe,df,Dermatofibroma,0.7692307692307693,13,0.7692307692307693,saturation,severe,decrease,0.4,0.6,0.0,100.0
+Model A - Baseline,saturation_decrease_severe,mel,Melanoma,0.2554347826086957,184,0.5543478260869565,saturation,severe,decrease,0.4,0.6,29.891304347826086,46.07843137254902
+Model A - Baseline,saturation_decrease_severe,nv,Melanocytic nevi,0.8691308691308691,1001,0.8431568431568431,saturation,severe,decrease,0.4,0.6,-2.5974025974025983,103.08056872037913
+Model A - Baseline,saturation_decrease_severe,vasc,Vascular lesions,0.6521739130434783,23,0.8695652173913043,saturation,severe,decrease,0.4,0.6,21.739130434782606,75.0
+Model B - Augmented,saturation_decrease_severe,akiec,Actinic keratoses,0.47761194029850745,67,0.7611940298507462,saturation,severe,decrease,0.4,0.6,28.35820895522388,62.745098039215684
+Model B - Augmented,saturation_decrease_severe,bcc,Basal cell carcinoma,0.673469387755102,98,0.6326530612244898,saturation,severe,decrease,0.4,0.6,-4.081632653061218,106.4516129032258
+Model B - Augmented,saturation_decrease_severe,bkl,Benign keratosis-like lesions,0.754601226993865,163,0.6748466257668712,saturation,severe,decrease,0.4,0.6,-7.975460122699385,111.81818181818181
+Model B - Augmented,saturation_decrease_severe,df,Dermatofibroma,0.8461538461538461,13,0.8461538461538461,saturation,severe,decrease,0.4,0.6,0.0,100.0
+Model B - Augmented,saturation_decrease_severe,mel,Melanoma,0.3967391304347826,184,0.5706521739130435,saturation,severe,decrease,0.4,0.6,17.391304347826086,69.52380952380952
+Model B - Augmented,saturation_decrease_severe,nv,Melanocytic nevi,0.9140859140859141,1001,0.8771228771228772,saturation,severe,decrease,0.4,0.6,-3.6963036963036933,104.2141230068337
+Model B - Augmented,saturation_decrease_severe,vasc,Vascular lesions,0.4782608695652174,23,0.782608695652174,saturation,severe,decrease,0.4,0.6,30.434782608695656,61.11111111111111
+Model A - Baseline,saturation_increase_severe,akiec,Actinic keratoses,0.7761194029850746,67,0.7164179104477612,saturation,severe,increase,0.4,1.4,-5.97014925373135,108.33333333333334
+Model A - Baseline,saturation_increase_severe,bcc,Basal cell carcinoma,0.47959183673469385,98,0.6326530612244898,saturation,severe,increase,0.4,1.4,15.306122448979597,75.80645161290322
+Model A - Baseline,saturation_increase_severe,bkl,Benign keratosis-like lesions,0.5214723926380368,163,0.6625766871165644,saturation,severe,increase,0.4,1.4,14.110429447852757,78.70370370370371
+Model A - Baseline,saturation_increase_severe,df,Dermatofibroma,0.6923076923076923,13,0.7692307692307693,saturation,severe,increase,0.4,1.4,7.692307692307699,89.99999999999999
+Model A - Baseline,saturation_increase_severe,mel,Melanoma,0.6793478260869565,184,0.5543478260869565,saturation,severe,increase,0.4,1.4,-12.5,122.54901960784315
+Model A - Baseline,saturation_increase_severe,nv,Melanocytic nevi,0.7942057942057942,1001,0.8431568431568431,saturation,severe,increase,0.4,1.4,4.895104895104896,94.19431279620854
+Model A - Baseline,saturation_increase_severe,vasc,Vascular lesions,1.0,23,0.8695652173913043,saturation,severe,increase,0.4,1.4,-13.043478260869568,115.00000000000001
+Model B - Augmented,saturation_increase_severe,akiec,Actinic keratoses,0.7313432835820896,67,0.7611940298507462,saturation,severe,increase,0.4,1.4,2.985074626865669,96.07843137254902
+Model B - Augmented,saturation_increase_severe,bcc,Basal cell carcinoma,0.6326530612244898,98,0.6326530612244898,saturation,severe,increase,0.4,1.4,0.0,100.0
+Model B - Augmented,saturation_increase_severe,bkl,Benign keratosis-like lesions,0.6073619631901841,163,0.6748466257668712,saturation,severe,increase,0.4,1.4,6.7484662576687064,90.00000000000001
+Model B - Augmented,saturation_increase_severe,df,Dermatofibroma,0.6153846153846154,13,0.8461538461538461,saturation,severe,increase,0.4,1.4,23.076923076923073,72.72727272727273
+Model B - Augmented,saturation_increase_severe,mel,Melanoma,0.6141304347826086,184,0.5706521739130435,saturation,severe,increase,0.4,1.4,-4.347826086956519,107.61904761904762
+Model B - Augmented,saturation_increase_severe,nv,Melanocytic nevi,0.8461538461538461,1001,0.8771228771228772,saturation,severe,increase,0.4,1.4,3.096903096903103,96.46924829157174
+Model B - Augmented,saturation_increase_severe,vasc,Vascular lesions,0.9565217391304348,23,0.782608695652174,saturation,severe,increase,0.4,1.4,-17.391304347826086,122.22222222222221
+Model A - Baseline,hue_decrease_mild,akiec,Actinic keratoses,0.7164179104477612,67,0.7164179104477612,hue,mild,decrease,0.01,-0.01,0.0,100.0
+Model A - Baseline,hue_decrease_mild,bcc,Basal cell carcinoma,0.6326530612244898,98,0.6326530612244898,hue,mild,decrease,0.01,-0.01,0.0,100.0
+Model A - Baseline,hue_decrease_mild,bkl,Benign keratosis-like lesions,0.6625766871165644,163,0.6625766871165644,hue,mild,decrease,0.01,-0.01,0.0,100.0
+Model A - Baseline,hue_decrease_mild,df,Dermatofibroma,0.8461538461538461,13,0.7692307692307693,hue,mild,decrease,0.01,-0.01,-7.692307692307687,109.99999999999999
+Model A - Baseline,hue_decrease_mild,mel,Melanoma,0.5543478260869565,184,0.5543478260869565,hue,mild,decrease,0.01,-0.01,0.0,100.0
+Model A - Baseline,hue_decrease_mild,nv,Melanocytic nevi,0.8391608391608392,1001,0.8431568431568431,hue,mild,decrease,0.01,-0.01,0.39960039960039717,99.5260663507109
+Model A - Baseline,hue_decrease_mild,vasc,Vascular lesions,0.8695652173913043,23,0.8695652173913043,hue,mild,decrease,0.01,-0.01,0.0,100.0
+Model B - Augmented,hue_decrease_mild,akiec,Actinic keratoses,0.7014925373134329,67,0.7611940298507462,hue,mild,decrease,0.01,-0.01,5.970149253731338,92.15686274509804
+Model B - Augmented,hue_decrease_mild,bcc,Basal cell carcinoma,0.6428571428571429,98,0.6326530612244898,hue,mild,decrease,0.01,-0.01,-1.0204081632653073,101.61290322580645
+Model B - Augmented,hue_decrease_mild,bkl,Benign keratosis-like lesions,0.6687116564417178,163,0.6748466257668712,hue,mild,decrease,0.01,-0.01,0.6134969325153339,99.0909090909091
+Model B - Augmented,hue_decrease_mild,df,Dermatofibroma,0.8461538461538461,13,0.8461538461538461,hue,mild,decrease,0.01,-0.01,0.0,100.0
+Model B - Augmented,hue_decrease_mild,mel,Melanoma,0.5760869565217391,184,0.5706521739130435,hue,mild,decrease,0.01,-0.01,-0.5434782608695676,100.95238095238095
+Model B - Augmented,hue_decrease_mild,nv,Melanocytic nevi,0.8731268731268731,1001,0.8771228771228772,hue,mild,decrease,0.01,-0.01,0.3996003996004083,99.54441913439635
+Model B - Augmented,hue_decrease_mild,vasc,Vascular lesions,0.782608695652174,23,0.782608695652174,hue,mild,decrease,0.01,-0.01,0.0,100.0
+Model A - Baseline,hue_increase_mild,akiec,Actinic keratoses,0.7313432835820896,67,0.7164179104477612,hue,mild,increase,0.01,0.01,-1.4925373134328401,102.08333333333334
+Model A - Baseline,hue_increase_mild,bcc,Basal cell carcinoma,0.6224489795918368,98,0.6326530612244898,hue,mild,increase,0.01,0.01,1.0204081632653073,98.38709677419355
+Model A - Baseline,hue_increase_mild,bkl,Benign keratosis-like lesions,0.6809815950920245,163,0.6625766871165644,hue,mild,increase,0.01,0.01,-1.8404907975460127,102.77777777777777
+Model A - Baseline,hue_increase_mild,df,Dermatofibroma,0.7692307692307693,13,0.7692307692307693,hue,mild,increase,0.01,0.01,0.0,100.0
+Model A - Baseline,hue_increase_mild,mel,Melanoma,0.5543478260869565,184,0.5543478260869565,hue,mild,increase,0.01,0.01,0.0,100.0
+Model A - Baseline,hue_increase_mild,nv,Melanocytic nevi,0.8411588411588412,1001,0.8431568431568431,hue,mild,increase,0.01,0.01,0.19980019980019303,99.76303317535546
+Model A - Baseline,hue_increase_mild,vasc,Vascular lesions,0.8695652173913043,23,0.8695652173913043,hue,mild,increase,0.01,0.01,0.0,100.0
+Model B - Augmented,hue_increase_mild,akiec,Actinic keratoses,0.6268656716417911,67,0.7611940298507462,hue,mild,increase,0.01,0.01,13.432835820895516,82.3529411764706
+Model B - Augmented,hue_increase_mild,bcc,Basal cell carcinoma,0.6326530612244898,98,0.6326530612244898,hue,mild,increase,0.01,0.01,0.0,100.0
+Model B - Augmented,hue_increase_mild,bkl,Benign keratosis-like lesions,0.6625766871165644,163,0.6748466257668712,hue,mild,increase,0.01,0.01,1.2269938650306789,98.18181818181819
+Model B - Augmented,hue_increase_mild,df,Dermatofibroma,0.8461538461538461,13,0.8461538461538461,hue,mild,increase,0.01,0.01,0.0,100.0
+Model B - Augmented,hue_increase_mild,mel,Melanoma,0.5597826086956522,184,0.5706521739130435,hue,mild,increase,0.01,0.01,1.0869565217391242,98.0952380952381
+Model B - Augmented,hue_increase_mild,nv,Melanocytic nevi,0.8791208791208791,1001,0.8771228771228772,hue,mild,increase,0.01,0.01,-0.19980019980019303,100.22779043280181
+Model B - Augmented,hue_increase_mild,vasc,Vascular lesions,0.782608695652174,23,0.782608695652174,hue,mild,increase,0.01,0.01,0.0,100.0
+Model A - Baseline,hue_decrease_moderate,akiec,Actinic keratoses,0.7164179104477612,67,0.7164179104477612,hue,moderate,decrease,0.03,-0.03,0.0,100.0
+Model A - Baseline,hue_decrease_moderate,bcc,Basal cell carcinoma,0.5816326530612245,98,0.6326530612244898,hue,moderate,decrease,0.03,-0.03,5.102040816326536,91.93548387096774
+Model A - Baseline,hue_decrease_moderate,bkl,Benign keratosis-like lesions,0.6134969325153374,163,0.6625766871165644,hue,moderate,decrease,0.03,-0.03,4.907975460122693,92.59259259259261
+Model A - Baseline,hue_decrease_moderate,df,Dermatofibroma,0.7692307692307693,13,0.7692307692307693,hue,moderate,decrease,0.03,-0.03,0.0,100.0
+Model A - Baseline,hue_decrease_moderate,mel,Melanoma,0.5108695652173914,184,0.5543478260869565,hue,moderate,decrease,0.03,-0.03,4.347826086956519,92.15686274509804
+Model A - Baseline,hue_decrease_moderate,nv,Melanocytic nevi,0.8491508491508492,1001,0.8431568431568431,hue,moderate,decrease,0.03,-0.03,-0.5994005994006013,100.71090047393365
+Model A - Baseline,hue_decrease_moderate,vasc,Vascular lesions,0.9565217391304348,23,0.8695652173913043,hue,moderate,decrease,0.03,-0.03,-8.695652173913048,110.00000000000001
+Model B - Augmented,hue_decrease_moderate,akiec,Actinic keratoses,0.7014925373134329,67,0.7611940298507462,hue,moderate,decrease,0.03,-0.03,5.970149253731338,92.15686274509804
+Model B - Augmented,hue_decrease_moderate,bcc,Basal cell carcinoma,0.6224489795918368,98,0.6326530612244898,hue,moderate,decrease,0.03,-0.03,1.0204081632653073,98.38709677419355
+Model B - Augmented,hue_decrease_moderate,bkl,Benign keratosis-like lesions,0.6257668711656442,163,0.6748466257668712,hue,moderate,decrease,0.03,-0.03,4.907975460122693,92.72727272727273
+Model B - Augmented,hue_decrease_moderate,df,Dermatofibroma,0.6923076923076923,13,0.8461538461538461,hue,moderate,decrease,0.03,-0.03,15.384615384615385,81.81818181818181
+Model B - Augmented,hue_decrease_moderate,mel,Melanoma,0.5597826086956522,184,0.5706521739130435,hue,moderate,decrease,0.03,-0.03,1.0869565217391242,98.0952380952381
+Model B - Augmented,hue_decrease_moderate,nv,Melanocytic nevi,0.8711288711288712,1001,0.8771228771228772,hue,moderate,decrease,0.03,-0.03,0.5994005994006013,99.31662870159454
+Model B - Augmented,hue_decrease_moderate,vasc,Vascular lesions,0.8695652173913043,23,0.782608695652174,hue,moderate,decrease,0.03,-0.03,-8.695652173913038,111.1111111111111
+Model A - Baseline,hue_increase_moderate,akiec,Actinic keratoses,0.6268656716417911,67,0.7164179104477612,hue,moderate,increase,0.03,0.03,8.955223880597007,87.50000000000001
+Model A - Baseline,hue_increase_moderate,bcc,Basal cell carcinoma,0.6122448979591837,98,0.6326530612244898,hue,moderate,increase,0.03,0.03,2.0408163265306145,96.77419354838709
+Model A - Baseline,hue_increase_moderate,bkl,Benign keratosis-like lesions,0.7300613496932515,163,0.6625766871165644,hue,moderate,increase,0.03,0.03,-6.748466257668717,110.18518518518519
+Model A - Baseline,hue_increase_moderate,df,Dermatofibroma,0.7692307692307693,13,0.7692307692307693,hue,moderate,increase,0.03,0.03,0.0,100.0
+Model A - Baseline,hue_increase_moderate,mel,Melanoma,0.5597826086956522,184,0.5543478260869565,hue,moderate,increase,0.03,0.03,-0.5434782608695676,100.98039215686273
+Model A - Baseline,hue_increase_moderate,nv,Melanocytic nevi,0.8401598401598401,1001,0.8431568431568431,hue,moderate,increase,0.03,0.03,0.29970029970030065,99.64454976303317
+Model A - Baseline,hue_increase_moderate,vasc,Vascular lesions,0.7391304347826086,23,0.8695652173913043,hue,moderate,increase,0.03,0.03,13.043478260869568,85.0
+Model B - Augmented,hue_increase_moderate,akiec,Actinic keratoses,0.44776119402985076,67,0.7611940298507462,hue,moderate,increase,0.03,0.03,31.343283582089548,58.82352941176471
+Model B - Augmented,hue_increase_moderate,bcc,Basal cell carcinoma,0.6530612244897959,98,0.6326530612244898,hue,moderate,increase,0.03,0.03,-2.0408163265306034,103.22580645161288
+Model B - Augmented,hue_increase_moderate,bkl,Benign keratosis-like lesions,0.6871165644171779,163,0.6748466257668712,hue,moderate,increase,0.03,0.03,-1.2269938650306789,101.81818181818183
+Model B - Augmented,hue_increase_moderate,df,Dermatofibroma,0.7692307692307693,13,0.8461538461538461,hue,moderate,increase,0.03,0.03,7.692307692307687,90.90909090909092
+Model B - Augmented,hue_increase_moderate,mel,Melanoma,0.5054347826086957,184,0.5706521739130435,hue,moderate,increase,0.03,0.03,6.521739130434778,88.57142857142858
+Model B - Augmented,hue_increase_moderate,nv,Melanocytic nevi,0.8821178821178821,1001,0.8771228771228772,hue,moderate,increase,0.03,0.03,-0.4995004995004937,100.56947608200456
+Model B - Augmented,hue_increase_moderate,vasc,Vascular lesions,0.7391304347826086,23,0.782608695652174,hue,moderate,increase,0.03,0.03,4.34782608695653,94.44444444444443
+Model A - Baseline,hue_decrease_severe,akiec,Actinic keratoses,0.7014925373134329,67,0.7164179104477612,hue,severe,decrease,0.05,-0.05,1.492537313432829,97.91666666666667
+Model A - Baseline,hue_decrease_severe,bcc,Basal cell carcinoma,0.6428571428571429,98,0.6326530612244898,hue,severe,decrease,0.05,-0.05,-1.0204081632653073,101.61290322580645
+Model A - Baseline,hue_decrease_severe,bkl,Benign keratosis-like lesions,0.5644171779141104,163,0.6625766871165644,hue,severe,decrease,0.05,-0.05,9.815950920245397,85.18518518518519
+Model A - Baseline,hue_decrease_severe,df,Dermatofibroma,0.8461538461538461,13,0.7692307692307693,hue,severe,decrease,0.05,-0.05,-7.692307692307687,109.99999999999999
+Model A - Baseline,hue_decrease_severe,mel,Melanoma,0.46195652173913043,184,0.5543478260869565,hue,severe,decrease,0.05,-0.05,9.239130434782611,83.33333333333333
+Model A - Baseline,hue_decrease_severe,nv,Melanocytic nevi,0.8461538461538461,1001,0.8431568431568431,hue,severe,decrease,0.05,-0.05,-0.29970029970030065,100.35545023696683
+Model A - Baseline,hue_decrease_severe,vasc,Vascular lesions,0.9565217391304348,23,0.8695652173913043,hue,severe,decrease,0.05,-0.05,-8.695652173913048,110.00000000000001
+Model B - Augmented,hue_decrease_severe,akiec,Actinic keratoses,0.6716417910447762,67,0.7611940298507462,hue,severe,decrease,0.05,-0.05,8.955223880597007,88.23529411764707
+Model B - Augmented,hue_decrease_severe,bcc,Basal cell carcinoma,0.6530612244897959,98,0.6326530612244898,hue,severe,decrease,0.05,-0.05,-2.0408163265306034,103.22580645161288
+Model B - Augmented,hue_decrease_severe,bkl,Benign keratosis-like lesions,0.5950920245398773,163,0.6748466257668712,hue,severe,decrease,0.05,-0.05,7.975460122699385,88.18181818181819
+Model B - Augmented,hue_decrease_severe,df,Dermatofibroma,0.6153846153846154,13,0.8461538461538461,hue,severe,decrease,0.05,-0.05,23.076923076923073,72.72727272727273
+Model B - Augmented,hue_decrease_severe,mel,Melanoma,0.5108695652173914,184,0.5706521739130435,hue,severe,decrease,0.05,-0.05,5.978260869565211,89.52380952380953
+Model B - Augmented,hue_decrease_severe,nv,Melanocytic nevi,0.8821178821178821,1001,0.8771228771228772,hue,severe,decrease,0.05,-0.05,-0.4995004995004937,100.56947608200456
+Model B - Augmented,hue_decrease_severe,vasc,Vascular lesions,0.9130434782608695,23,0.782608695652174,hue,severe,decrease,0.05,-0.05,-13.043478260869556,116.66666666666666
+Model A - Baseline,hue_increase_severe,akiec,Actinic keratoses,0.5671641791044776,67,0.7164179104477612,hue,severe,increase,0.05,0.05,14.925373134328357,79.16666666666666
+Model A - Baseline,hue_increase_severe,bcc,Basal cell carcinoma,0.6428571428571429,98,0.6326530612244898,hue,severe,increase,0.05,0.05,-1.0204081632653073,101.61290322580645
+Model A - Baseline,hue_increase_severe,bkl,Benign keratosis-like lesions,0.7300613496932515,163,0.6625766871165644,hue,severe,increase,0.05,0.05,-6.748466257668717,110.18518518518519
+Model A - Baseline,hue_increase_severe,df,Dermatofibroma,0.7692307692307693,13,0.7692307692307693,hue,severe,increase,0.05,0.05,0.0,100.0
+Model A - Baseline,hue_increase_severe,mel,Melanoma,0.4673913043478261,184,0.5543478260869565,hue,severe,increase,0.05,0.05,8.695652173913043,84.31372549019608
+Model A - Baseline,hue_increase_severe,nv,Melanocytic nevi,0.8401598401598401,1001,0.8431568431568431,hue,severe,increase,0.05,0.05,0.29970029970030065,99.64454976303317
+Model A - Baseline,hue_increase_severe,vasc,Vascular lesions,0.7391304347826086,23,0.8695652173913043,hue,severe,increase,0.05,0.05,13.043478260869568,85.0
+Model B - Augmented,hue_increase_severe,akiec,Actinic keratoses,0.3582089552238806,67,0.7611940298507462,hue,severe,increase,0.05,0.05,40.298507462686565,47.05882352941176
+Model B - Augmented,hue_increase_severe,bcc,Basal cell carcinoma,0.6224489795918368,98,0.6326530612244898,hue,severe,increase,0.05,0.05,1.0204081632653073,98.38709677419355
+Model B - Augmented,hue_increase_severe,bkl,Benign keratosis-like lesions,0.7116564417177914,163,0.6748466257668712,hue,severe,increase,0.05,0.05,-3.6809815950920255,105.45454545454544
+Model B - Augmented,hue_increase_severe,df,Dermatofibroma,0.6153846153846154,13,0.8461538461538461,hue,severe,increase,0.05,0.05,23.076923076923073,72.72727272727273
+Model B - Augmented,hue_increase_severe,mel,Melanoma,0.47282608695652173,184,0.5706521739130435,hue,severe,increase,0.05,0.05,9.782608695652172,82.85714285714286
+Model B - Augmented,hue_increase_severe,nv,Melanocytic nevi,0.8791208791208791,1001,0.8771228771228772,hue,severe,increase,0.05,0.05,-0.19980019980019303,100.22779043280181
+Model B - Augmented,hue_increase_severe,vasc,Vascular lesions,0.6956521739130435,23,0.782608695652174,hue,severe,increase,0.05,0.05,8.695652173913048,88.88888888888889

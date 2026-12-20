@@ -1,0 +1,88 @@
+{
+    "seed": 42,
+    "dataset": "HAM10000",
+    "framework": "PyTorch",
+    "architecture": "ResNet-18",
+    "pretrained_weights": "IMAGENET1K_V1",
+    "image_height": 224,
+    "image_width": 224,
+    "image_channels": 3,
+    "image_format": "CHW",
+    "color_mode": "RGB",
+    "resize_method": "bilinear",
+    "antialias": true,
+    "normalization": {
+        "mean": [
+            0.485,
+            0.456,
+            0.406
+        ],
+        "std": [
+            0.229,
+            0.224,
+            0.225
+        ]
+    },
+    "num_classes": 7,
+    "class_to_index": {
+        "akiec": 0,
+        "bcc": 1,
+        "bkl": 2,
+        "df": 3,
+        "mel": 4,
+        "nv": 5,
+        "vasc": 6
+    },
+    "index_to_class": {
+        "0": "akiec",
+        "1": "bcc",
+        "2": "bkl",
+        "3": "df",
+        "4": "mel",
+        "5": "nv",
+        "6": "vasc"
+    },
+    "class_names": {
+        "akiec": "Actinic keratoses",
+        "bcc": "Basal cell carcinoma",
+        "bkl": "Benign keratosis-like lesions",
+        "df": "Dermatofibroma",
+        "mel": "Melanoma",
+        "nv": "Melanocytic nevi",
+        "vasc": "Vascular lesions"
+    },
+    "class_weights": {
+        "0": 4.7068733153638815,
+        "1": 2.9348739495798317,
+        "2": 1.2599206349206349,
+        "3": 10.394345238095237,
+        "4": 1.3146997929606625,
+        "5": 0.21258141091971514,
+        "6": 10.846273291925465
+    },
+    "color_augmentation": {
+        "brightness": 0.15,
+        "contrast": 0.2,
+        "saturation": 0.15,
+        "hue": 0.02
+    },
+    "loss_function": "Weighted CrossEntropyLoss",
+    "splitting": {
+        "method": "StratifiedGroupKFold",
+        "group": "lesion_id",
+        "target_ratios": {
+            "train": 0.7,
+            "validation": 0.15,
+            "test": 0.15
+        },
+        "train_images": 6985,
+        "validation_images": 1481,
+        "test_images": 1549
+    },
+    "versions": {
+        "torch": "2.11.0+cpu",
+        "torchvision": "0.26.0+cpu",
+        "numpy": "2.1.3",
+        "pandas": "2.3.3"
+    }
+}

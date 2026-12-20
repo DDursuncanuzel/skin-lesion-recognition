@@ -1,0 +1,8 @@
+class_code,class_name,image_count,percentage
+akiec,Actinic keratoses,67,4.325371207230471
+bcc,Basal cell carcinoma,98,6.326662362814719
+bkl,Benign keratosis-like lesions,163,10.5229180116204
+df,Dermatofibroma,13,0.8392511297611362
+mel,Melanoma,184,11.878631375080698
+nv,Melanocytic nevi,1001,64.62233699160748
+vasc,Vascular lesions,23,1.4848289218850872

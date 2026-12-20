@@ -1,0 +1,202 @@
+[
+    {
+        "condition": "original",
+        "transformation": "none",
+        "severity": "none",
+        "direction": "none",
+        "magnitude": 0.0,
+        "factor": null
+    },
+    {
+        "condition": "brightness_decrease_mild",
+        "transformation": "brightness",
+        "severity": "mild",
+        "direction": "decrease",
+        "magnitude": 0.1,
+        "factor": 0.9
+    },
+    {
+        "condition": "brightness_increase_mild",
+        "transformation": "brightness",
+        "severity": "mild",
+        "direction": "increase",
+        "magnitude": 0.1,
+        "factor": 1.1
+    },
+    {
+        "condition": "brightness_decrease_moderate",
+        "transformation": "brightness",
+        "severity": "moderate",
+        "direction": "decrease",
+        "magnitude": 0.25,
+        "factor": 0.75
+    },
+    {
+        "condition": "brightness_increase_moderate",
+        "transformation": "brightness",
+        "severity": "moderate",
+        "direction": "increase",
+        "magnitude": 0.25,
+        "factor": 1.25
+    },
+    {
+        "condition": "brightness_decrease_severe",
+        "transformation": "brightness",
+        "severity": "severe",
+        "direction": "decrease",
+        "magnitude": 0.4,
+        "factor": 0.6
+    },
+    {
+        "condition": "brightness_increase_severe",
+        "transformation": "brightness",
+        "severity": "severe",
+        "direction": "increase",
+        "magnitude": 0.4,
+        "factor": 1.4
+    },
+    {
+        "condition": "contrast_decrease_mild",
+        "transformation": "contrast",
+        "severity": "mild",
+        "direction": "decrease",
+        "magnitude": 0.1,
+        "factor": 0.9
+    },
+    {
+        "condition": "contrast_increase_mild",
+        "transformation": "contrast",
+        "severity": "mild",
+        "direction": "increase",
+        "magnitude": 0.1,
+        "factor": 1.1
+    },
+    {
+        "condition": "contrast_decrease_moderate",
+        "transformation": "contrast",
+        "severity": "moderate",
+        "direction": "decrease",
+        "magnitude": 0.25,
+        "factor": 0.75
+    },
+    {
+        "condition": "contrast_increase_moderate",
+        "transformation": "contrast",
+        "severity": "moderate",
+        "direction": "increase",
+        "magnitude": 0.25,
+        "factor": 1.25
+    },
+    {
+        "condition": "contrast_decrease_severe",
+        "transformation": "contrast",
+        "severity": "severe",
+        "direction": "decrease",
+        "magnitude": 0.4,
+        "factor": 0.6
+    },
+    {
+        "condition": "contrast_increase_severe",
+        "transformation": "contrast",
+        "severity": "severe",
+        "direction": "increase",
+        "magnitude": 0.4,
+        "factor": 1.4
+    },
+    {
+        "condition": "saturation_decrease_mild",
+        "transformation": "saturation",
+        "severity": "mild",
+        "direction": "decrease",
+        "magnitude": 0.1,
+        "factor": 0.9
+    },
+    {
+        "condition": "saturation_increase_mild",
+        "transformation": "saturation",
+        "severity": "mild",
+        "direction": "increase",
+        "magnitude": 0.1,
+        "factor": 1.1
+    },
+    {
+        "condition": "saturation_decrease_moderate",
+        "transformation": "saturation",
+        "severity": "moderate",
+        "direction": "decrease",
+        "magnitude": 0.25,
+        "factor": 0.75
+    },
+    {
+        "condition": "saturation_increase_moderate",
+        "transformation": "saturation",
+        "severity": "moderate",
+        "direction": "increase",
+        "magnitude": 0.25,
+        "factor": 1.25
+    },
+    {
+        "condition": "saturation_decrease_severe",
+        "transformation": "saturation",
+        "severity": "severe",
+        "direction": "decrease",
+        "magnitude": 0.4,
+        "factor": 0.6
+    },
+    {
+        "condition": "saturation_increase_severe",
+        "transformation": "saturation",
+        "severity": "severe",
+        "direction": "increase",
+        "magnitude": 0.4,
+        "factor": 1.4
+    },
+    {
+        "condition": "hue_decrease_mild",
+        "transformation": "hue",
+        "severity": "mild",
+        "direction": "decrease",
+        "magnitude": 0.01,
+        "factor": -0.01
+    },
+    {
+        "condition": "hue_increase_mild",
+        "transformation": "hue",
+        "severity": "mild",
+        "direction": "increase",
+        "magnitude": 0.01,
+        "factor": 0.01
+    },
+    {
+        "condition": "hue_decrease_moderate",
+        "transformation": "hue",
+        "severity": "moderate",
+        "direction": "decrease",
+        "magnitude": 0.03,
+        "factor": -0.03
+    },
+    {
+        "condition": "hue_increase_moderate",
+        "transformation": "hue",
+        "severity": "moderate",
+        "direction": "increase",
+        "magnitude": 0.03,
+        "factor": 0.03
+    },
+    {
+        "condition": "hue_decrease_severe",
+        "transformation": "hue",
+        "severity": "severe",
+        "direction": "decrease",
+        "magnitude": 0.05,
+        "factor": -0.05
+    },
+    {
+        "condition": "hue_increase_severe",
+        "transformation": "hue",
+        "severity": "severe",
+        "direction": "increase",
+        "magnitude": 0.05,
+        "factor": 0.05
+    }
+]

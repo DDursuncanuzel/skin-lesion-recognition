@@ -1,0 +1,9 @@
+{
+    "model_name": "model_b_augmented",
+    "epochs_completed": 10,
+    "best_epoch": 5,
+    "best_val_macro_recall": 0.7085101083453473,
+    "total_training_seconds": 1324.14412856102,
+    "total_training_minutes": 22.06906880935033,
+    "checkpoint_path": "/kaggle/working/models/model_b_augmented_best.pth"
+}

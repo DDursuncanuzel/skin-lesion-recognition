@@ -1,0 +1,73 @@
+{
+    "architecture": "ResNet-18",
+    "framework": "PyTorch",
+    "num_classes": 7,
+    "input": {
+        "height": 224,
+        "width": 224,
+        "channels": 3,
+        "color_mode": "RGB",
+        "resize_method": "bilinear",
+        "antialias": true
+    },
+    "normalization": {
+        "mean": [
+            0.485,
+            0.456,
+            0.406
+        ],
+        "std": [
+            0.229,
+            0.224,
+            0.225
+        ]
+    },
+    "class_to_index": {
+        "akiec": 0,
+        "bcc": 1,
+        "bkl": 2,
+        "df": 3,
+        "mel": 4,
+        "nv": 5,
+        "vasc": 6
+    },
+    "index_to_class": {
+        "0": "akiec",
+        "1": "bcc",
+        "2": "bkl",
+        "3": "df",
+        "4": "mel",
+        "5": "nv",
+        "6": "vasc"
+    },
+    "class_names": {
+        "akiec": "Actinic keratoses",
+        "bcc": "Basal cell carcinoma",
+        "bkl": "Benign keratosis-like lesions",
+        "df": "Dermatofibroma",
+        "mel": "Melanoma",
+        "nv": "Melanocytic nevi",
+        "vasc": "Vascular lesions"
+    },
+    "models": {
+        "model_a": {
+            "name": "Baseline",
+            "filename": "model_a_baseline.pth",
+            "color_augmentation": false,
+            "best_epoch": 3,
+            "validation_macro_recall": 0.7152410851434546
+        },
+        "model_b": {
+            "name": "Augmented",
+            "filename": "model_b_augmented.pth",
+            "color_augmentation": true,
+            "best_epoch": 5,
+            "validation_macro_recall": 0.7085101083453473
+        }
+    },
+    "versions": {
+        "torch": "2.11.0+cu130",
+        "torchvision": "0.26.0+cu130"
+    },
+    "intended_use": "Research and educational purposes only."
+}
