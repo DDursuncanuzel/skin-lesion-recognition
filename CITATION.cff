@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it."
+title: "Skin-lesion recognition under color and illumination shifts"
+type: software
+authors:
+  - given-names: Fabio
+    family-names: Henriquez
+    affiliation: "University of Europe for Applied Sciences"
+  - given-names: Dursun Can
+    family-names: Uzel
+    affiliation: "University of Europe for Applied Sciences"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/DDursuncanuzel/skin-lesion-recognition"
