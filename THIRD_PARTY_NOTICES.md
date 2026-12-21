@@ -13,6 +13,30 @@ See the [LICENSE](LICENSE) file for details.
 This project uses the HAM10000 dataset for non-commercial
 academic research and educational purposes.
 
+### Dataset Sources
+
+Original dataset:
+https://doi.org/10.7910/DVN/DBW86T
+
+Kaggle dataset version used in this project:
+https://www.kaggle.com/datasets/kmader/skin-cancer-mnist-ham10000
+
+Original ISIC Challenge:
+https://challenge2018.isic-archive.com
+
+### Dataset License
+
+The Kaggle version of the HAM10000 dataset declares
+the Creative Commons Attribution-NonCommercial-ShareAlike
+4.0 International (CC BY-NC-SA 4.0) license.
+
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+Dataset materials and adapted image examples remain
+subject to applicable original licensing conditions.
+
+The project's MIT License does not apply to these materials.
+
 ### Original Authors
 
 - Philipp Tschandl
