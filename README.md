@@ -7,6 +7,7 @@
 ![Docker](https://img.shields.io/badge/Docker-Deployment-2496ED)
 ![Status](https://img.shields.io/badge/Status-Deployed-success)
 ![Research](https://img.shields.io/badge/Purpose-Academic%20Research-purple)
+[![DOI](https://img.shields.io/static/v1?label=DOI&message=10.5281%2Fzenodo.25502755&color=blue)](https://doi.org/10.5281/zenodo.25502755)
 
 ## Table of Contents
 
